@@ -14,7 +14,10 @@ fn sidecar(path: &Path, suffix: &str) -> PathBuf {
 fn regular_file_bytes(path: &Path, optional: bool) -> io::Result<u64> {
     match fs::symlink_metadata(path) {
         Ok(m) if m.is_file() => Ok(m.len()),
-        Ok(_) => Err(io::Error::new(io::ErrorKind::InvalidInput, "not a regular file")),
+        Ok(_) => Err(io::Error::new(
+            io::ErrorKind::InvalidInput,
+            "not a regular file",
+        )),
         Err(e) if optional && e.kind() == io::ErrorKind::NotFound => Ok(0),
         Err(e) => Err(e),
     }
@@ -30,23 +33,30 @@ fn inspect(path: &Path) -> io::Result<(u64, u64, u64)> {
 
 fn run() -> Result<(), Box<dyn std::error::Error>> {
     let mut args = std::env::args_os().skip(1);
-    let path = args.next().ok_or("usage: cliptown-storage-doctor DATABASE")?;
+    let path = args
+        .next()
+        .ok_or("usage: cliptown-storage-doctor DATABASE")?;
     if args.next().is_some() {
         return Err("usage: cliptown-storage-doctor DATABASE".into());
     }
     let (db, wal, shm) = inspect(Path::new(&path))?;
-    let total = db.checked_add(wal).and_then(|v| v.checked_add(shm))
+    let total = db
+        .checked_add(wal)
+        .and_then(|v| v.checked_add(shm))
         .ok_or("size overflow")?;
-    println!("{}", serde_json::json!({
-        "schema_version": 1,
-        "read_only": true,
-        "database_bytes": db,
-        "wal_bytes": wal,
-        "shm_bytes": shm,
-        "total_logical_bytes": total,
-        "snapshot_consistent": false,
-        "other_files_included": false
-    }));
+    println!(
+        "{}",
+        serde_json::json!({
+            "schema_version": 1,
+            "read_only": true,
+            "database_bytes": db,
+            "wal_bytes": wal,
+            "shm_bytes": shm,
+            "total_logical_bytes": total,
+            "snapshot_consistent": false,
+            "other_files_included": false
+        })
+    );
     Ok(())
 }
 
