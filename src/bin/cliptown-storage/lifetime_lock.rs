@@ -85,4 +85,58 @@ mod tests {
         drop(first);
         run_child(false);
     }
+
+    #[test]
+    fn child_holds_until_terminated() {
+        let Ok(directory) = std::env::var("CLIPTOWN_CRASH_TEST_CHILD") else {
+            return;
+        };
+        let directory = Path::new(&directory);
+        let _guard = LifetimeLock::acquire(directory).unwrap();
+        fs::write(directory.join("ready"), b"locked").unwrap();
+        // Never release voluntarily; parent terminates this test process.
+        loop {
+            std::thread::park();
+        }
+    }
+
+    #[test]
+    fn terminated_owner_releases_lock_without_removing_sentinel() {
+        let dir = tempfile::tempdir().unwrap();
+        let sentinel = dir.path().join(LOCK_NAME);
+        drop(Connection::open(&sentinel).unwrap());
+        let mut child = std::process::Command::new(std::env::current_exe().unwrap())
+            .args([
+                "--exact",
+                "lifetime_lock::tests::child_holds_until_terminated",
+                "--nocapture",
+            ])
+            .env("CLIPTOWN_CRASH_TEST_CHILD", dir.path())
+            .spawn()
+            .unwrap();
+
+        // Perform assertions only after killing/reaping the child, so an
+        // assertion failure cannot strand the synthetic lock holder.
+        let deadline = std::time::Instant::now() + Duration::from_secs(15);
+        let mut ready = false;
+        while std::time::Instant::now() < deadline {
+            if dir.path().join("ready").is_file() {
+                ready = true;
+                break;
+            }
+            if child.try_wait().unwrap().is_some() {
+                break;
+            }
+            std::thread::sleep(Duration::from_millis(20));
+        }
+        let blocked = ready && LifetimeLock::acquire(dir.path()).is_err();
+        let killed = child.kill();
+        let _ = child.wait();
+        assert!(ready, "child never acquired lock");
+        assert!(blocked, "parent acquired while child held lock");
+        killed.unwrap();
+        assert!(sentinel.is_file());
+        assert!(LifetimeLock::acquire(dir.path()).is_ok());
+    }
+
 }
