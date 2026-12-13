@@ -54,7 +54,10 @@ mod tests {
             return;
         };
         let expect_busy = std::env::var_os("CLIPTOWN_LOCK_TEST_EXPECT_BUSY").is_some();
-        assert_eq!(LifetimeLock::acquire(Path::new(&directory)).is_err(), expect_busy);
+        assert_eq!(
+            LifetimeLock::acquire(Path::new(&directory)).is_err(),
+            expect_busy
+        );
     }
 
     #[test]
