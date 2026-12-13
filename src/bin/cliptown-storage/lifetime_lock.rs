@@ -67,7 +67,11 @@ mod tests {
         let first = LifetimeLock::acquire(dir.path()).unwrap();
         let run_child = |busy: bool| {
             let mut child = std::process::Command::new(std::env::current_exe().unwrap());
-            child.args(["--exact", "lifetime_lock::tests::child_lock_probe", "--nocapture"]);
+            child.args([
+                "--exact",
+                "lifetime_lock::tests::child_lock_probe",
+                "--nocapture",
+            ]);
             child.env("CLIPTOWN_LOCK_TEST_CHILD", dir.path());
             child.env_remove("CLIPTOWN_LOCK_TEST_EXPECT_BUSY");
             if busy {
