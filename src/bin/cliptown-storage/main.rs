@@ -17,7 +17,7 @@
 
 mod planner;
 
-use std::collections::BTreeMap;
+use std::collections::{BTreeMap, HashSet};
 use std::fs;
 use std::path::{Path, PathBuf};
 use std::process::ExitCode;
@@ -417,10 +417,17 @@ fn prune(args: &Args) -> Result<Value> {
     let mut proposed = Vec::new();
     let mut protected = 0;
     let mut remaining_bytes = candidates.iter().try_fold(0_i64, |total, row| {
-        total.checked_add(row.bytes).ok_or_else(|| CliError::io("size overflow"))
+        total
+            .checked_add(row.bytes)
+            .ok_or_else(|| CliError::io("size overflow"))
     })?;
+    let eligible: HashSet<&str> = candidates
+        .iter()
+        .filter(|c| !c.pinned && c.backed_up_to_both)
+        .map(|c| c.id.as_str())
+        .collect();
     for r in &plan.retirements {
-        if candidates.iter().any(|c| c.id == r.id && !c.pinned && c.backed_up_to_both) {
+        if eligible.contains(r.id.as_str()) {
             remaining_bytes -= r.bytes;
             proposed.push(json!({ "id": r.id, "reason": r.reason.name(), "bytes": r.bytes }));
         } else {
