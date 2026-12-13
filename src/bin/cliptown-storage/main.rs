@@ -1,4 +1,4 @@
-//! `cliptown-storage`: inspect and clean ClipTown's local history without
+//! `cliptown-storage`: inspect ClipTown's local history without
 //! launching the app (item 8). This release is inspection-only.
 //!
 //! ```text
@@ -287,7 +287,7 @@ fn classify(name: &str, is_dir: bool) -> &'static str {
     if name.starts_with(DB_FILE) {
         "history (v2)"
     } else if name.contains(IMPORTED_SUFFIX) {
-        "legacy, already imported (safe to remove)"
+        "legacy, import marker present (preserve)"
     } else if LEGACY_FILES.iter().any(|l| name.starts_with(l)) {
         "legacy, not yet imported (keep)"
     } else if name.starts_with("semantic-") {
@@ -505,15 +505,15 @@ fn vacuum(args: &Args) -> Result<Value> {
     }))
 }
 
-const HELP: &str = "cliptown-storage: inspect and clean ClipTown history without opening the app
+const HELP: &str = "cliptown-storage: inspect ClipTown history without opening the app
 
   locate                         list ClipTown data directories and what is in them
   stats   [--db PATH] [--top N]  items, bytes by kind, backup coverage, largest items
   prune   [--db PATH] [--max-items N] [--max-gb G] [--soft-gb G] [--large-mb M] [--apply]
-                                 retire items with the app's rules (dry run by default)
+                                 preview conditional candidates; never retire items
   legacy  [--dir PATH] [--remove-imported --apply]
-                                 list old encrypted history; remove already-imported copies
-  vacuum  [--db PATH] [--apply]  rewrite the database to return free space to the disk
+                                 list old encrypted history; preserve all originals
+  vacuum  [--db PATH] [--apply]  estimate reclaimable space without rewriting the database
 
 Mutation is disabled, including --apply and --force. Output is JSON.";
 
@@ -727,6 +727,14 @@ mod tests {
         .is_err());
         assert_eq!(fs::metadata(imported).unwrap().len(), 100);
         assert_eq!(fs::metadata(original).unwrap().len(), 50);
+    }
+
+    #[test]
+    fn legacy_marker_never_authorizes_deletion() {
+        assert_eq!(
+            classify("clip-history.v1.db.imported", false),
+            "legacy, import marker present (preserve)"
+        );
     }
 
     #[test]
