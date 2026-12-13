@@ -15,6 +15,7 @@
 //! not proof that every original clipping was recovered. All estimates are
 //! metadata-only, conditional, and never authorize deletion.
 
+mod lifetime_lock;
 mod planner;
 
 use std::collections::{BTreeMap, HashSet};
@@ -494,6 +495,22 @@ fn legacy(args: &Args) -> Result<Value> {
     }))
 }
 
+fn lock_check(args: &Args) -> Result<Value> {
+    require_read_only(args)?;
+    let dir = args
+        .values
+        .get("--dir")
+        .map(PathBuf::from)
+        .ok_or_else(|| CliError::usage("lock-check requires explicit --dir PATH"))?;
+    let _guard = lifetime_lock::LifetimeLock::acquire(&dir)
+        .map_err(|_| CliError::io("storage lifetime lock unavailable"))?;
+    Ok(json!({
+        "acquired_during_probe": true,
+        "mutation_enabled": false,
+        "note": "Probe releases lock before returning; not evidence that older apps are stopped",
+    }))
+}
+
 fn vacuum(args: &Args) -> Result<Value> {
     let path = default_db(args)?;
     require_read_only(args)?;
@@ -512,6 +529,7 @@ fn vacuum(args: &Args) -> Result<Value> {
 
 const HELP: &str = "cliptown-storage: inspect ClipTown history without opening the app
 
+  lock-check --dir PATH          probe existing candidate lifetime lock without modifying history
   locate                         list ClipTown data directories and what is in them
   stats   [--db PATH] [--top N]  items, bytes by kind, backup coverage, largest items
   prune   [--db PATH] [--max-items N] [--max-gb G] [--soft-gb G] [--large-mb M] [--apply]
@@ -535,6 +553,7 @@ fn run(raw: Vec<String>) -> Result<Option<Value>> {
         "prune" => prune(&args).map(Some),
         "legacy" => legacy(&args).map(Some),
         "vacuum" => vacuum(&args).map(Some),
+        "lock-check" => lock_check(&args).map(Some),
         "help" | "-h" | "--help" => {
             println!("{HELP}");
             Ok(None)
