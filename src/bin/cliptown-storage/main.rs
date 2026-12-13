@@ -23,9 +23,9 @@ use std::path::{Path, PathBuf};
 use std::process::ExitCode;
 
 use planner::{plan_retention, Budget, Candidate};
-use rusqlite::{Connection, OpenFlags};
 #[cfg(test)]
 use rusqlite::params;
+use rusqlite::{Connection, OpenFlags};
 use serde_json::{json, Value};
 
 const DB_FILE: &str = "clip-history.v2.db";
@@ -213,7 +213,9 @@ fn require_read_only(args: &Args) -> Result<()> {
 
 fn open(path: &Path, write: bool) -> Result<Connection> {
     if write || !fs::symlink_metadata(path)?.is_file() {
-        return Err(CliError::io("expected an existing regular database, read-only"));
+        return Err(CliError::io(
+            "expected an existing regular database, read-only",
+        ));
     }
     let flags = OpenFlags::SQLITE_OPEN_READ_ONLY | OpenFlags::SQLITE_OPEN_NO_MUTEX;
     let db = Connection::open_with_flags(path, flags)?;
@@ -669,8 +671,15 @@ mod tests {
             )
             .unwrap();
         let out = prune(&args(&[
-            "prune", "--db", db.to_str().unwrap(), "--max-gb", "0.005",
-            "--soft-gb", "0.002", "--large-mb", "1",
+            "prune",
+            "--db",
+            db.to_str().unwrap(),
+            "--max-gb",
+            "0.005",
+            "--soft-gb",
+            "0.002",
+            "--large-mb",
+            "1",
         ]))
         .unwrap();
         assert!(out["conditional_candidates"].as_array().unwrap().is_empty());
@@ -708,8 +717,14 @@ mod tests {
         let dry = legacy(&args(&["legacy", "--dir", d, "--remove-imported"])).unwrap();
         assert_eq!(dry["freed_bytes"], 0);
         assert!(legacy(&args(&[
-            "legacy", "--dir", d, "--remove-imported", "--apply", "--force"
-        ])).is_err());
+            "legacy",
+            "--dir",
+            d,
+            "--remove-imported",
+            "--apply",
+            "--force"
+        ]))
+        .is_err());
         assert_eq!(fs::metadata(imported).unwrap().len(), 100);
         assert_eq!(fs::metadata(original).unwrap().len(), 50);
     }

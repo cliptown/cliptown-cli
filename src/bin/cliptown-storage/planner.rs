@@ -72,7 +72,6 @@ impl Reason {
             Reason::HardLimitUnsynced => "hardLimitUnsynced",
         }
     }
-
 }
 
 #[derive(Clone, Debug, PartialEq, Eq)]
@@ -115,7 +114,9 @@ pub fn plan_retention(candidates: &[Candidate], budget: Budget) -> Result<Plan, 
         if !ids.insert(item.id.as_str()) {
             return Err(format!("duplicate id {}", item.id));
         }
-        total = total.checked_add(item.bytes).ok_or("payload size overflow")?;
+        total = total
+            .checked_add(item.bytes)
+            .ok_or("payload size overflow")?;
     }
     let mut by_age: Vec<&Candidate> = candidates.iter().filter(|c| !c.pinned).collect();
     by_age.sort_by(|a, b| older_first(a, b));
