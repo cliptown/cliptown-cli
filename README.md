@@ -35,3 +35,23 @@ Secrets live in this repo **encrypted** with [sops](https://github.com/getsops/s
 `env/dec/<name>.env` (gitignored, mode 0600) and symlinks `./.env` to it. The
 Nix dev shell provides the tooling, `just env-audit` runs keyless in CI, and
 containers decrypt at `docker run` — never at build. See [`env/README.md`](env/README.md).
+
+## Local storage: `cliptown-storage`
+
+Inspection-only recovery for v2 local history without starting the app.
+
+```bash
+cargo run --release --bin cliptown-storage -- locate
+cargo run --release --bin cliptown-storage -- stats
+cargo run --release --bin cliptown-storage -- prune --max-gb 2 --max-items 1000
+cargo run --release --bin cliptown-storage -- legacy
+cargo run --release --bin cliptown-storage -- vacuum
+```
+
+All mutation requests (including `--apply` and `--force`) fail closed until a
+shared application lifetime lock, authenticated exact durable receipts, and
+complete legacy-import evidence are implemented. Local hash equality alone is
+not proof of durable backup. The conditional prune preview filters protected
+rows from the older app policy; it is not a complete safe plan and is not
+authorization to delete. All legacy originals are preserved. Output is metadata
+only, not clipping content.
