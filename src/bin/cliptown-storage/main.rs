@@ -1,5 +1,5 @@
 //! `cliptown-storage`: inspect and clean ClipTown's local history without
-//! launching the app (item 8).
+//! launching the app (item 8). This release is inspection-only.
 //!
 //! ```text
 //! cliptown-storage locate
@@ -10,23 +10,22 @@
 //! cliptown-storage vacuum  [--db PATH] [--apply] [--force]
 //! ```
 //!
-//! Every command that changes anything is a dry run unless `--apply` is
-//! given, and refuses to run while ClipTown is open unless `--force`.
-//! `prune` uses the app's own retention rules (golden-tested), retires one
-//! item per transaction, and re-verifies inside that transaction that an item
-//! retired "because it is backed up" still has D1 *and* Neon receipts for its
-//! current content. Output is JSON on stdout; errors go to stderr with the
-//! CLI's exit codes (2 arguments, 5 local I/O).
+//! No mutation is admitted until the desktop and CLI share a verified lifetime
+//! lock and durable receipts are authenticated. A legacy imported filename is
+//! not proof that every original clipping was recovered. All estimates are
+//! metadata-only, conditional, and never authorize deletion.
 
 mod planner;
 
 use std::collections::BTreeMap;
 use std::fs;
 use std::path::{Path, PathBuf};
-use std::process::{Command, ExitCode};
+use std::process::ExitCode;
 
-use planner::{plan_retention, Budget, Candidate, Reason};
-use rusqlite::{params, Connection, OpenFlags, OptionalExtension};
+use planner::{plan_retention, Budget, Candidate};
+use rusqlite::{Connection, OpenFlags};
+#[cfg(test)]
+use rusqlite::params;
 use serde_json::{json, Value};
 
 const DB_FILE: &str = "clip-history.v2.db";
@@ -36,7 +35,6 @@ const LEGACY_FILES: &[&str] = &[
     "clip-vault.v1.json",
 ];
 const IMPORTED_SUFFIX: &str = ".imported";
-const APP_PROCESS: &str = "cliptown_app";
 
 #[derive(Debug)]
 struct CliError {
@@ -204,33 +202,20 @@ fn db_footprint(path: &Path) -> u64 {
         + file_bytes(&with_suffix(path, "-shm"))
 }
 
-fn app_running() -> bool {
-    Command::new("pgrep")
-        .args(["-x", APP_PROCESS])
-        .output()
-        .map(|o| o.status.success())
-        .unwrap_or(false)
-}
-
-fn require_app_closed(args: &Args) -> Result<()> {
-    if args.has("--apply") && !args.has("--force") && app_running() {
+fn require_read_only(args: &Args) -> Result<()> {
+    if args.has("--apply") || args.has("--force") {
         return Err(CliError::usage(
-            "ClipTown is running; quit it first (or pass --force: SQLite locking keeps this safe, \
-             but the app will not see the change until it reloads)",
+            "mutation disabled: shared offline lock and authenticated durable receipts are not qualified",
         ));
     }
     Ok(())
 }
 
 fn open(path: &Path, write: bool) -> Result<Connection> {
-    if !path.is_file() {
-        return Err(CliError::io(format!("{} is not a file", path.display())));
+    if write || !fs::symlink_metadata(path)?.is_file() {
+        return Err(CliError::io("expected an existing regular database, read-only"));
     }
-    let flags = if write {
-        OpenFlags::SQLITE_OPEN_READ_WRITE | OpenFlags::SQLITE_OPEN_NO_MUTEX
-    } else {
-        OpenFlags::SQLITE_OPEN_READ_ONLY | OpenFlags::SQLITE_OPEN_NO_MUTEX
-    };
+    let flags = OpenFlags::SQLITE_OPEN_READ_ONLY | OpenFlags::SQLITE_OPEN_NO_MUTEX;
     let db = Connection::open_with_flags(path, flags)?;
     db.busy_timeout(std::time::Duration::from_secs(10))?;
     db.pragma_update(None, "foreign_keys", "ON")?;
@@ -403,16 +388,13 @@ fn budget_from(args: &Args) -> Result<Budget> {
 fn prune(args: &Args) -> Result<Value> {
     let path = default_db(args)?;
     let budget = budget_from(args)?;
-    let apply = args.has("--apply");
-    if apply {
-        require_app_closed(args)?;
-    }
-    let mut db = open(&path, apply)?;
+    require_read_only(args)?;
+    let db = open(&path, false)?;
     let candidates: Vec<Candidate> = {
         let mut stmt = db.prepare(
             "SELECT clip_id, byte_size, sort_at, pinned,
                     coalesce(d1_sha256 = content_sha256 AND neon_sha256 = content_sha256, 0)
-             FROM clips",
+             FROM clips LIMIT 100001",
         )?;
         let rows = stmt.query_map([], |r| {
             Ok(Candidate {
@@ -425,75 +407,53 @@ fn prune(args: &Args) -> Result<Value> {
         })?;
         rows.collect::<std::result::Result<_, _>>()?
     };
+    if candidates.len() > 100_000 {
+        return Err(CliError::io("metadata row budget exceeded"));
+    }
+    // The old app policy is retained for comparison only. Local digest columns
+    // are not authenticated receipts. Even the conditional preview must not
+    // suggest pinned or unmatched rows as eligible for safe retirement.
     let plan = plan_retention(&candidates, budget).map_err(CliError::io)?;
-    let before = db_footprint(&path);
-    let mut retired = Vec::new();
-    let mut skipped = Vec::new();
+    let mut proposed = Vec::new();
+    let mut protected = 0;
+    let mut remaining_bytes = candidates.iter().try_fold(0_i64, |total, row| {
+        total.checked_add(row.bytes).ok_or_else(|| CliError::io("size overflow"))
+    })?;
     for r in &plan.retirements {
-        if !apply {
-            retired.push(json!({ "id": r.id, "reason": r.reason.name(), "bytes": r.bytes }));
-            continue;
+        if candidates.iter().any(|c| c.id == r.id && !c.pinned && c.backed_up_to_both) {
+            remaining_bytes -= r.bytes;
+            proposed.push(json!({ "id": r.id, "reason": r.reason.name(), "bytes": r.bytes }));
+        } else {
+            protected += 1;
         }
-        // One item per transaction; re-verify the backup under the lock.
-        let tx = db.transaction_with_behavior(rusqlite::TransactionBehavior::Immediate)?;
-        let row: Option<(i64, bool)> = tx
-            .query_row(
-                "SELECT rowid, coalesce(d1_sha256 = content_sha256 AND neon_sha256 = content_sha256, 0)
-                 FROM clips WHERE clip_id = ?",
-                params![r.id],
-                |q| Ok((q.get(0)?, q.get::<_, i64>(1)? == 1)),
-            )
-            .optional()?;
-        let Some((rowid, backed_up)) = row else {
-            skipped.push(json!({ "id": r.id, "why": "already gone" }));
-            continue;
-        };
-        if r.reason.requires_backup() && !backed_up {
-            skipped.push(json!({ "id": r.id, "why": "backup no longer verified" }));
-            continue;
-        }
-        tx.execute("DELETE FROM clips_fts WHERE rowid = ?", params![rowid])?;
-        tx.execute("DELETE FROM clips WHERE clip_id = ?", params![r.id])?;
-        tx.commit()?;
-        retired.push(json!({ "id": r.id, "reason": r.reason.name(), "bytes": r.bytes }));
     }
-    if apply && !retired.is_empty() {
-        db.execute_batch("PRAGMA incremental_vacuum; PRAGMA wal_checkpoint(TRUNCATE);")?;
-    }
-    let unsynced = plan
-        .retirements
-        .iter()
-        .filter(|r| r.reason == Reason::HardLimitUnsynced)
-        .count();
+    let before = db_footprint(&path);
     Ok(json!({
         "database": path,
-        "dry_run": !apply,
+        "dry_run": true,
+        "mutation_enabled": false,
+        "receipt_authentication_verified": false,
         "budget": {
             "max_items": budget.max_items, "max_bytes": budget.max_bytes,
             "soft_max_bytes": budget.soft_max_bytes, "large_item_bytes": budget.large_item_bytes,
         },
-        "retired": retired,
-        "skipped": skipped,
-        "retired_unsynced": unsynced,
-        "remaining_items": plan.remaining_items,
-        "remaining_payload_bytes": plan.remaining_bytes,
-        "over_budget_with_pinned_only": plan.over_budget_with_pinned_only,
+        "conditional_candidates": proposed,
+        "protected_legacy_candidates": protected,
+        "retired": [],
+        "retired_unsynced": 0,
+        "remaining_items_if_verified": candidates.len() - proposed.len(),
+        "remaining_payload_bytes_if_verified": remaining_bytes,
         "file_bytes_before": before,
-        "file_bytes_after": if apply { db_footprint(&path) } else { before },
-        "note": if apply { Value::Null } else { json!("dry run: pass --apply to retire these items") },
+        "file_bytes_after": before,
+        "note": "Conditional subset of legacy plan; not a complete safe plan or deletion authorization",
     }))
 }
 
 fn legacy(args: &Args) -> Result<Value> {
     let dir = default_dir(args)?;
-    let remove = args.has("--remove-imported");
-    let apply = args.has("--apply");
-    if remove && apply {
-        require_app_closed(args)?;
-    }
+    require_read_only(args)?;
     let mut imported = Vec::new();
     let mut pending = Vec::new();
-    let mut freed = 0u64;
     for entry in fs::read_dir(&dir)? {
         let entry = entry?;
         let name = entry.file_name().to_string_lossy().into_owned();
@@ -502,11 +462,7 @@ fn legacy(args: &Args) -> Result<Value> {
         }
         let bytes = entry.metadata()?.len();
         if name.contains(IMPORTED_SUFFIX) {
-            // Only files the app already imported (and renamed) are removable.
-            if remove && apply {
-                fs::remove_file(entry.path())?;
-                freed += bytes;
-            }
+            // Marker alone does not certify a complete import; always preserve it.
             imported.push(json!({ "name": name, "bytes": bytes }));
         } else {
             pending.push(json!({ "name": name, "bytes": bytes }));
@@ -516,35 +472,27 @@ fn legacy(args: &Args) -> Result<Value> {
         "directory": dir,
         "already_imported": imported,
         "not_yet_imported": pending,
-        "removed": remove && apply,
-        "freed_bytes": freed,
+        "removed": false,
+        "freed_bytes": 0,
         "note": if !pending.is_empty() {
             json!("not-yet-imported files are kept: open ClipTown (Settings › Retry import) to import them")
-        } else if remove && !apply {
-            json!("dry run: pass --apply to delete the already-imported files")
-        } else { Value::Null },
+        } else { json!("originals preserved; import marker is not a completeness receipt") },
     }))
 }
 
 fn vacuum(args: &Args) -> Result<Value> {
     let path = default_db(args)?;
-    let apply = args.has("--apply");
-    if apply {
-        require_app_closed(args)?;
-    }
+    require_read_only(args)?;
     let before = db_footprint(&path);
-    let db = open(&path, apply)?;
+    let db = open(&path, false)?;
     let free_pages: i64 = db.query_row("PRAGMA freelist_count", [], |r| r.get(0))?;
     let page_size: i64 = db.query_row("PRAGMA page_size", [], |r| r.get(0))?;
-    if apply {
-        db.execute_batch("VACUUM; PRAGMA wal_checkpoint(TRUNCATE);")?;
-    }
     Ok(json!({
         "database": path,
-        "dry_run": !apply,
+        "dry_run": true,
         "reclaimable_bytes": free_pages * page_size,
         "file_bytes_before": before,
-        "file_bytes_after": if apply { db_footprint(&path) } else { before },
+        "file_bytes_after": before,
     }))
 }
 
@@ -558,10 +506,11 @@ const HELP: &str = "cliptown-storage: inspect and clean ClipTown history without
                                  list old encrypted history; remove already-imported copies
   vacuum  [--db PATH] [--apply]  rewrite the database to return free space to the disk
 
-Changes need --apply and ClipTown closed (or --force). Output is JSON.";
+Mutation is disabled, including --apply and --force. Output is JSON.";
 
 fn run(raw: Vec<String>) -> Result<Option<Value>> {
     let args = parse_args(raw)?;
+    require_read_only(&args)?;
     if args.has("--help") {
         println!("{HELP}");
         return Ok(None);
@@ -668,11 +617,9 @@ mod tests {
         let db_arg = db.to_str().unwrap();
         let out = prune(&args(&["prune", "--db", db_arg, "--max-items", "5"])).unwrap();
         assert_eq!(out["dry_run"], true);
-        assert_eq!(
-            out["retired"].as_array().unwrap().len(),
-            4,
-            "9 unpinned -> 5"
-        );
+        assert!(out["retired"].as_array().unwrap().is_empty());
+        assert_eq!(out["conditional_candidates"].as_array().unwrap().len(), 1);
+        assert_eq!(out["protected_legacy_candidates"], 3);
         let count: i64 = open(&db, false)
             .unwrap()
             .query_row("SELECT count(*) FROM clips", [], |r| r.get(0))
@@ -681,58 +628,32 @@ mod tests {
     }
 
     #[test]
-    fn prune_applies_one_item_at_a_time_and_cleans_dependents() {
+    fn mutation_is_disabled_even_with_force_and_data_is_unchanged() {
         let dir = tempfile::tempdir().unwrap();
         let db = fixture(dir.path());
         let db_arg = db.to_str().unwrap();
-        // 4.6 MB payload; soft 2 MB, large items >= 1 MB: the backed-up large
-        // c8 goes first, then nothing unsynced while under the hard limit.
-        let out = prune(&args(&[
-            "prune",
-            "--db",
-            db_arg,
-            "--max-gb",
-            "0.005",
-            "--soft-gb",
-            "0.002",
-            "--large-mb",
-            "1",
-            "--apply",
-            "--force",
-        ]))
-        .unwrap();
-        let retired: Vec<&str> = out["retired"]
-            .as_array()
-            .unwrap()
-            .iter()
-            .map(|r| r["id"].as_str().unwrap())
-            .collect();
-        assert_eq!(retired, vec!["c8"]);
-        assert_eq!(out["retired_unsynced"], 0);
+        for command in ["prune", "vacuum"] {
+            for flags in [vec!["--apply"], vec!["--apply", "--force"]] {
+                let mut argv = vec![command, "--db", db_arg];
+                argv.extend(flags);
+                assert!(run(argv.iter().map(|s| s.to_string()).collect()).is_err());
+            }
+        }
         let conn = open(&db, false).unwrap();
+        let count: i64 = conn
+            .query_row("SELECT count(*) FROM clips", [], |r| r.get(0))
+            .unwrap();
+        assert_eq!(count, 10);
         let blobs: i64 = conn
-            .query_row(
-                "SELECT count(*) FROM clip_blobs WHERE clip_id = 'c8'",
-                [],
-                |r| r.get(0),
-            )
+            .query_row("SELECT count(*) FROM clip_blobs", [], |r| r.get(0))
             .unwrap();
-        assert_eq!(blobs, 0, "blob removed by cascade");
-        let fts: i64 = conn
-            .query_row(
-                "SELECT count(*) FROM clips_fts WHERE clips_fts MATCH 'c8'",
-                [],
-                |r| r.get(0),
-            )
-            .unwrap();
-        assert_eq!(fts, 0, "search index entry removed");
+        assert_eq!(blobs, 10);
     }
 
     #[test]
-    fn a_stale_receipt_stops_a_backup_based_retirement() {
+    fn a_stale_receipt_is_not_even_a_conditional_candidate() {
         let dir = tempfile::tempdir().unwrap();
         let db = fixture(dir.path());
-        // Content changed after upload: receipts no longer match.
         Connection::open(&db)
             .unwrap()
             .execute(
@@ -741,20 +662,11 @@ mod tests {
             )
             .unwrap();
         let out = prune(&args(&[
-            "prune",
-            "--db",
-            db.to_str().unwrap(),
-            "--max-gb",
-            "0.005",
-            "--soft-gb",
-            "0.002",
-            "--large-mb",
-            "1",
-            "--apply",
-            "--force",
+            "prune", "--db", db.to_str().unwrap(), "--max-gb", "0.005",
+            "--soft-gb", "0.002", "--large-mb", "1",
         ]))
         .unwrap();
-        assert!(out["retired"].as_array().unwrap().is_empty());
+        assert!(out["conditional_candidates"].as_array().unwrap().is_empty());
     }
 
     #[test]
@@ -779,28 +691,20 @@ mod tests {
     }
 
     #[test]
-    fn legacy_only_removes_already_imported_files() {
+    fn legacy_preserves_imported_and_original_files() {
         let dir = tempfile::tempdir().unwrap();
-        fs::write(dir.path().join("clip-history.v1.db.imported"), [0u8; 100]).unwrap();
-        fs::write(dir.path().join("clip-history.v1.db"), [0u8; 50]).unwrap();
+        let imported = dir.path().join("clip-history.v1.db.imported");
+        let original = dir.path().join("clip-history.v1.db");
+        fs::write(&imported, [0u8; 100]).unwrap();
+        fs::write(&original, [0u8; 50]).unwrap();
         let d = dir.path().to_str().unwrap();
         let dry = legacy(&args(&["legacy", "--dir", d, "--remove-imported"])).unwrap();
         assert_eq!(dry["freed_bytes"], 0);
-        let out = legacy(&args(&[
-            "legacy",
-            "--dir",
-            d,
-            "--remove-imported",
-            "--apply",
-            "--force",
-        ]))
-        .unwrap();
-        assert_eq!(out["freed_bytes"], 100);
-        assert!(!dir.path().join("clip-history.v1.db.imported").exists());
-        assert!(
-            dir.path().join("clip-history.v1.db").exists(),
-            "unimported kept"
-        );
+        assert!(legacy(&args(&[
+            "legacy", "--dir", d, "--remove-imported", "--apply", "--force"
+        ])).is_err());
+        assert_eq!(fs::metadata(imported).unwrap().len(), 100);
+        assert_eq!(fs::metadata(original).unwrap().len(), 50);
     }
 
     #[test]

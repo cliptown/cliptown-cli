@@ -24,7 +24,7 @@ impl Budget {
         Budget {
             max_items,
             max_bytes,
-            soft_max_bytes: soft.unwrap_or(max_bytes * 4 / 5),
+            soft_max_bytes: soft.unwrap_or(max_bytes / 5 * 4 + max_bytes % 5 * 4 / 5),
             large_item_bytes: large,
         }
     }
@@ -73,10 +73,6 @@ impl Reason {
         }
     }
 
-    /// Retired only because a verified backup exists.
-    pub fn requires_backup(self) -> bool {
-        matches!(self, Reason::SoftLimitBackedUp | Reason::HardLimitBackedUp)
-    }
 }
 
 #[derive(Clone, Debug, PartialEq, Eq)]
@@ -119,7 +115,7 @@ pub fn plan_retention(candidates: &[Candidate], budget: Budget) -> Result<Plan, 
         if !ids.insert(item.id.as_str()) {
             return Err(format!("duplicate id {}", item.id));
         }
-        total += item.bytes;
+        total = total.checked_add(item.bytes).ok_or("payload size overflow")?;
     }
     let mut by_age: Vec<&Candidate> = candidates.iter().filter(|c| !c.pinned).collect();
     by_age.sort_by(|a, b| older_first(a, b));
