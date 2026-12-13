@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "vectors": [
   {
    "budget": {
@@ -306,34 +306,14 @@
       "bytes": 68273
      },
      {
-      "id": "c856-9",
-      "reason": "countCap",
-      "bytes": 160027
-     },
-     {
       "id": "c480-16",
       "reason": "countCap",
       "bytes": 5885
      },
      {
-      "id": "c863-30",
-      "reason": "countCap",
-      "bytes": 27776
-     },
-     {
-      "id": "c932-22",
-      "reason": "countCap",
-      "bytes": 26648
-     },
-     {
       "id": "c972-21",
       "reason": "countCap",
       "bytes": 61084
-     },
-     {
-      "id": "c977-15",
-      "reason": "countCap",
-      "bytes": 162320
      },
      {
       "id": "c473-1",
@@ -351,83 +331,43 @@
       "bytes": 115162
      },
      {
-      "id": "c143-13",
-      "reason": "countCap",
-      "bytes": 3337962
-     },
-     {
-      "id": "c172-17",
-      "reason": "countCap",
-      "bytes": 88605
-     },
-     {
-      "id": "c600-0",
-      "reason": "countCap",
-      "bytes": 93135
-     },
-     {
       "id": "c225-33",
       "reason": "countCap",
       "bytes": 86389
      },
      {
-      "id": "c343-8",
-      "reason": "softLimitBackedUp",
-      "bytes": 3896454
-     },
-     {
-      "id": "c319-10",
-      "reason": "hardLimitBackedUp",
-      "bytes": 147397
-     },
-     {
-      "id": "c325-26",
-      "reason": "hardLimitBackedUp",
-      "bytes": 147245
-     },
-     {
-      "id": "c902-19",
-      "reason": "hardLimitBackedUp",
-      "bytes": 107447
-     },
-     {
-      "id": "c263-4",
-      "reason": "hardLimitBackedUp",
-      "bytes": 65433
-     },
-     {
       "id": "c877-34",
-      "reason": "hardLimitBackedUp",
+      "reason": "countCap",
       "bytes": 36619
      },
      {
-      "id": "c28-14",
-      "reason": "hardLimitUnsynced",
-      "bytes": 46535
+      "id": "c343-8",
+      "reason": "countCap",
+      "bytes": 3896454
      },
      {
-      "id": "c248-3",
-      "reason": "hardLimitUnsynced",
-      "bytes": 8192
+      "id": "c325-26",
+      "reason": "countCap",
+      "bytes": 147245
      },
      {
-      "id": "c247-38",
-      "reason": "hardLimitUnsynced",
-      "bytes": 78602
+      "id": "c263-4",
+      "reason": "countCap",
+      "bytes": 65433
      },
      {
-      "id": "c29-11",
-      "reason": "hardLimitUnsynced",
-      "bytes": 41124
+      "id": "c902-19",
+      "reason": "countCap",
+      "bytes": 107447
      },
      {
-      "id": "c486-12",
-      "reason": "hardLimitUnsynced",
-      "bytes": 4939186
+      "id": "c319-10",
+      "reason": "countCap",
+      "bytes": 147397
      }
     ],
-    "remaining_items": 11,
-    "remaining_bytes": 978852,
+    "remaining_items": 23,
+    "remaining_bytes": 9988964,
     "over_budget_with_pinned_only": false
    }
   },
@@ -699,25 +639,10 @@
       "id": "c803-20",
       "reason": "hardLimitBackedUp",
       "bytes": 7224
-     },
-     {
-      "id": "c838-12",
-      "reason": "hardLimitUnsynced",
-      "bytes": 196622
-     },
-     {
-      "id": "c153-9",
-      "reason": "hardLimitUnsynced",
-      "bytes": 96021
-     },
-     {
-      "id": "c369-4",
-      "reason": "hardLimitUnsynced",
-      "bytes": 4612868
      }
     ],
-    "remaining_items": 9,
-    "remaining_bytes": 1016683,
+    "remaining_items": 12,
+    "remaining_bytes": 5922194,
     "over_budget_with_pinned_only": false
    }
   },
@@ -943,23 +868,18 @@
       "bytes": 141634
      },
      {
-      "id": "c192-6",
+      "id": "c737-2",
       "reason": "countCap",
-      "bytes": 189392
-     },
-     {
-      "id": "c669-0",
-      "reason": "countCap",
-      "bytes": 196695
+      "bytes": 63568
      },
      {
       "id": "c741-20",
-      "reason": "softLimitBackedUp",
+      "reason": "countCap",
       "bytes": 3794901
      }
     ],
-    "remaining_items": 20,
-    "remaining_bytes": 6440100,
+    "remaining_items": 21,
+    "remaining_bytes": 6762619,
     "over_budget_with_pinned_only": false
    }
   },
@@ -1155,11 +1075,6 @@
       "bytes": 126035
      },
      {
-      "id": "c789-20",
-      "reason": "countCap",
-      "bytes": 113507
-     },
-     {
       "id": "c810-12",
       "reason": "countCap",
       "bytes": 147368
@@ -1195,33 +1110,23 @@
       "bytes": 4774850
      },
      {
-      "id": "c698-4",
-      "reason": "countCap",
-      "bytes": 14660
-     },
-     {
-      "id": "c92-6",
-      "reason": "countCap",
-      "bytes": 116006
-     },
-     {
       "id": "c106-8",
       "reason": "countCap",
       "bytes": 152692
      },
      {
-      "id": "c524-10",
+      "id": "c496-5",
       "reason": "countCap",
-      "bytes": 73213
+      "bytes": 22600
      },
      {
-      "id": "c876-14",
+      "id": "c178-7",
       "reason": "countCap",
-      "bytes": 157005
+      "bytes": 123728
      }
     ],
-    "remaining_items": 11,
-    "remaining_bytes": 4265131,
+    "remaining_items": 14,
+    "remaining_bytes": 4593194,
     "over_budget_with_pinned_only": false
    }
   },
@@ -2017,45 +1922,10 @@
       "id": "c590-4",
       "reason": "hardLimitBackedUp",
       "bytes": 27908
-     },
-     {
-      "id": "c60-6",
-      "reason": "hardLimitUnsynced",
-      "bytes": 3292392
-     },
-     {
-      "id": "c919-21",
-      "reason": "hardLimitUnsynced",
-      "bytes": 92428
-     },
-     {
-      "id": "c325-17",
-      "reason": "hardLimitUnsynced",
-      "bytes": 53152
-     },
-     {
-      "id": "c55-15",
-      "reason": "hardLimitUnsynced",
-      "bytes": 12583
-     },
-     {
-      "id": "c389-12",
-      "reason": "hardLimitUnsynced",
-      "bytes": 77829
-     },
-     {
-      "id": "c744-9",
-      "reason": "hardLimitUnsynced",
-      "bytes": 194469
-     },
-     {
-      "id": "c206-7",
-      "reason": "hardLimitUnsynced",
-      "bytes": 4219825
      }
     ],
-    "remaining_items": 2,
-    "remaining_bytes": 371432,
+    "remaining_items": 9,
+    "remaining_bytes": 8314110,
     "over_budget_with_pinned_only": false
    }
   },
@@ -2316,16 +2186,6 @@
    "expected": {
     "retirements": [
      {
-      "id": "c286-6",
-      "reason": "countCap",
-      "bytes": 120036
-     },
-     {
-      "id": "c34-18",
-      "reason": "countCap",
-      "bytes": 20622
-     },
-     {
       "id": "c998-25",
       "reason": "countCap",
       "bytes": 92687
@@ -2336,29 +2196,9 @@
       "bytes": 4341060
      },
      {
-      "id": "c538-11",
-      "reason": "countCap",
-      "bytes": 179549
-     },
-     {
-      "id": "c176-19",
-      "reason": "countCap",
-      "bytes": 156718
-     },
-     {
       "id": "c512-22",
       "reason": "countCap",
       "bytes": 30575
-     },
-     {
-      "id": "c60-1",
-      "reason": "countCap",
-      "bytes": 12758
-     },
-     {
-      "id": "c836-33",
-      "reason": "countCap",
-      "bytes": 125473
      },
      {
       "id": "c707-27",
@@ -2381,16 +2221,6 @@
       "bytes": 18307
      },
      {
-      "id": "c464-29",
-      "reason": "countCap",
-      "bytes": 37845
-     },
-     {
-      "id": "c878-26",
-      "reason": "countCap",
-      "bytes": 59479
-     },
-     {
       "id": "c238-4",
       "reason": "countCap",
       "bytes": 36416
@@ -2406,63 +2236,43 @@
       "bytes": 170428
      },
      {
-      "id": "c942-30",
+      "id": "c264-20",
       "reason": "countCap",
-      "bytes": 4255161
-     },
-     {
-      "id": "c168-14",
-      "reason": "hardLimitBackedUp",
-      "bytes": 189018
+      "bytes": 37885
      },
      {
       "id": "c107-15",
-      "reason": "hardLimitBackedUp",
+      "reason": "countCap",
       "bytes": 186612
      },
      {
       "id": "c397-16",
-      "reason": "hardLimitBackedUp",
+      "reason": "countCap",
       "bytes": 119097
      },
      {
-      "id": "c102-9",
-      "reason": "hardLimitBackedUp",
-      "bytes": 87825
+      "id": "c168-14",
+      "reason": "countCap",
+      "bytes": 189018
      },
      {
       "id": "c833-5",
-      "reason": "hardLimitBackedUp",
+      "reason": "countCap",
       "bytes": 56672
      },
      {
-      "id": "c264-20",
-      "reason": "hardLimitBackedUp",
-      "bytes": 37885
-     },
-     {
       "id": "c571-8",
-      "reason": "hardLimitBackedUp",
+      "reason": "countCap",
       "bytes": 37877
      },
      {
-      "id": "c429-31",
-      "reason": "hardLimitUnsynced",
-      "bytes": 110371
-     },
-     {
-      "id": "c526-28",
-      "reason": "hardLimitUnsynced",
-      "bytes": 198506
-     },
-     {
-      "id": "c671-10",
-      "reason": "hardLimitUnsynced",
-      "bytes": 3621650
+      "id": "c102-9",
+      "reason": "countCap",
+      "bytes": 87825
      }
     ],
-    "remaining_items": 6,
-    "remaining_bytes": 5342253,
+    "remaining_items": 18,
+    "remaining_bytes": 14240421,
     "over_budget_with_pinned_only": false
    }
   },
@@ -2643,48 +2453,48 @@
       "bytes": 139282
      },
      {
-      "id": "c180-13",
-      "reason": "countCap",
-      "bytes": 190640
-     },
-     {
       "id": "c973-0",
       "reason": "countCap",
       "bytes": 118824
      },
      {
-      "id": "c145-3",
-      "reason": "countCap",
-      "bytes": 80305
-     },
-     {
-      "id": "c494-4",
-      "reason": "countCap",
-      "bytes": 144856
-     },
-     {
-      "id": "c213-8",
-      "reason": "countCap",
-      "bytes": 30958
-     },
-     {
-      "id": "c959-5",
-      "reason": "countCap",
-      "bytes": 54481
-     },
-     {
-      "id": "c7-12",
-      "reason": "countCap",
-      "bytes": 79699
-     },
-     {
       "id": "c327-2",
       "reason": "countCap",
       "bytes": 3744
+     },
+     {
+      "id": "c362-17",
+      "reason": "countCap",
+      "bytes": 23859
+     },
+     {
+      "id": "c370-6",
+      "reason": "countCap",
+      "bytes": 103646
+     },
+     {
+      "id": "c65-10",
+      "reason": "countCap",
+      "bytes": 139360
+     },
+     {
+      "id": "c350-14",
+      "reason": "countCap",
+      "bytes": 179590
+     },
+     {
+      "id": "c348-16",
+      "reason": "countCap",
+      "bytes": 102599
+     },
+     {
+      "id": "c980-19",
+      "reason": "countCap",
+      "bytes": 190762
      }
     ],
     "remaining_items": 10,
-    "remaining_bytes": 3599119,
+    "remaining_bytes": 3440242,
     "over_budget_with_pinned_only": false
    }
   },
@@ -2821,46 +2631,11 @@
       "id": "c548-12",
       "reason": "hardLimitBackedUp",
       "bytes": 46558
-     },
-     {
-      "id": "c211-0",
-      "reason": "hardLimitUnsynced",
-      "bytes": 1794359
-     },
-     {
-      "id": "c373-7",
-      "reason": "hardLimitUnsynced",
-      "bytes": 4626
-     },
-     {
-      "id": "c929-6",
-      "reason": "hardLimitUnsynced",
-      "bytes": 62968
-     },
-     {
-      "id": "c192-9",
-      "reason": "hardLimitUnsynced",
-      "bytes": 19753
-     },
-     {
-      "id": "c373-4",
-      "reason": "hardLimitUnsynced",
-      "bytes": 65843
-     },
-     {
-      "id": "c543-1",
-      "reason": "hardLimitUnsynced",
-      "bytes": 159955
-     },
-     {
-      "id": "c596-10",
-      "reason": "hardLimitUnsynced",
-      "bytes": 67899
      }
     ],
-    "remaining_items": 2,
-    "remaining_bytes": 3733286,
-    "over_budget_with_pinned_only": true
+    "remaining_items": 9,
+    "remaining_bytes": 5908689,
+    "over_budget_with_pinned_only": false
    }
   },
   {
@@ -3017,55 +2792,10 @@
       "id": "c681-2",
       "reason": "hardLimitBackedUp",
       "bytes": 10506
-     },
-     {
-      "id": "c492-11",
-      "reason": "hardLimitUnsynced",
-      "bytes": 170431
-     },
-     {
-      "id": "c126-6",
-      "reason": "hardLimitUnsynced",
-      "bytes": 151453
-     },
-     {
-      "id": "c318-10",
-      "reason": "hardLimitUnsynced",
-      "bytes": 99659
-     },
-     {
-      "id": "c202-12",
-      "reason": "hardLimitUnsynced",
-      "bytes": 14006
-     },
-     {
-      "id": "c757-13",
-      "reason": "hardLimitUnsynced",
-      "bytes": 169411
-     },
-     {
-      "id": "c804-8",
-      "reason": "hardLimitUnsynced",
-      "bytes": 175796
-     },
-     {
-      "id": "c525-16",
-      "reason": "hardLimitUnsynced",
-      "bytes": 96678
-     },
-     {
-      "id": "c615-15",
-      "reason": "hardLimitUnsynced",
-      "bytes": 175032
-     },
-     {
-      "id": "c706-9",
-      "reason": "hardLimitUnsynced",
-      "bytes": 181157
      }
     ],
-    "remaining_items": 3,
-    "remaining_bytes": 4980710,
+    "remaining_items": 12,
+    "remaining_bytes": 6214333,
     "over_budget_with_pinned_only": false
    }
   },
@@ -3284,11 +3014,6 @@
    "expected": {
     "retirements": [
      {
-      "id": "c45-28",
-      "reason": "countCap",
-      "bytes": 133120
-     },
-     {
       "id": "c735-18",
       "reason": "countCap",
       "bytes": 43662
@@ -3299,24 +3024,29 @@
       "bytes": 73057
      },
      {
-      "id": "c230-12",
-      "reason": "countCap",
-      "bytes": 139484
-     },
-     {
       "id": "c439-11",
       "reason": "countCap",
       "bytes": 27652
      },
      {
-      "id": "c363-13",
-      "reason": "countCap",
-      "bytes": 91308
-     },
-     {
       "id": "c411-6",
       "reason": "countCap",
       "bytes": 107248
+     },
+     {
+      "id": "c174-15",
+      "reason": "countCap",
+      "bytes": 65461
+     },
+     {
+      "id": "c206-20",
+      "reason": "countCap",
+      "bytes": 97554
+     },
+     {
+      "id": "c974-22",
+      "reason": "countCap",
+      "bytes": 50587
      },
      {
       "id": "c125-8",
@@ -3342,35 +3072,10 @@
       "id": "c411-17",
       "reason": "hardLimitBackedUp",
       "bytes": 111460
-     },
-     {
-      "id": "c206-20",
-      "reason": "hardLimitBackedUp",
-      "bytes": 97554
-     },
-     {
-      "id": "c174-15",
-      "reason": "hardLimitBackedUp",
-      "bytes": 65461
-     },
-     {
-      "id": "c974-22",
-      "reason": "hardLimitBackedUp",
-      "bytes": 50587
-     },
-     {
-      "id": "c399-1",
-      "reason": "hardLimitUnsynced",
-      "bytes": 90742
-     },
-     {
-      "id": "c671-24",
-      "reason": "hardLimitUnsynced",
-      "bytes": 4720688
      }
     ],
-    "remaining_items": 12,
-    "remaining_bytes": 1096173,
+    "remaining_items": 17,
+    "remaining_bytes": 6271515,
     "over_budget_with_pinned_only": false
    }
   },
@@ -3622,29 +3327,14 @@
       "bytes": 45960
      },
      {
-      "id": "c975-22",
-      "reason": "countCap",
-      "bytes": 109270
-     },
-     {
       "id": "c993-18",
       "reason": "countCap",
       "bytes": 195894
      },
      {
-      "id": "c583-12",
-      "reason": "countCap",
-      "bytes": 2039995
-     },
-     {
       "id": "c261-4",
       "reason": "countCap",
       "bytes": 188563
-     },
-     {
-      "id": "c639-25",
-      "reason": "countCap",
-      "bytes": 138981
      },
      {
       "id": "c109-1",
@@ -3657,31 +3347,6 @@
       "bytes": 145848
      },
      {
-      "id": "c658-20",
-      "reason": "countCap",
-      "bytes": 72275
-     },
-     {
-      "id": "c135-21",
-      "reason": "countCap",
-      "bytes": 5668
-     },
-     {
-      "id": "c575-8",
-      "reason": "countCap",
-      "bytes": 95161
-     },
-     {
-      "id": "c11-0",
-      "reason": "countCap",
-      "bytes": 121362
-     },
-     {
-      "id": "c715-28",
-      "reason": "countCap",
-      "bytes": 99507
-     },
-     {
       "id": "c235-2",
       "reason": "countCap",
       "bytes": 182399
@@ -3692,34 +3357,9 @@
       "bytes": 30642
      },
      {
-      "id": "c344-10",
-      "reason": "countCap",
-      "bytes": 103795
-     },
-     {
       "id": "c765-23",
       "reason": "countCap",
       "bytes": 112463
-     },
-     {
-      "id": "c809-13",
-      "reason": "countCap",
-      "bytes": 65753
-     },
-     {
-      "id": "c870-31",
-      "reason": "countCap",
-      "bytes": 131732
-     },
-     {
-      "id": "c565-29",
-      "reason": "countCap",
-      "bytes": 100113
-     },
-     {
-      "id": "c669-17",
-      "reason": "countCap",
-      "bytes": 147353
      },
      {
       "id": "c830-32",
@@ -3727,13 +3367,23 @@
       "bytes": 181767
      },
      {
-      "id": "c178-27",
+      "id": "c211-19",
       "reason": "countCap",
-      "bytes": 65234
+      "bytes": 44575
+     },
+     {
+      "id": "c31-7",
+      "reason": "countCap",
+      "bytes": 19558
+     },
+     {
+      "id": "c870-24",
+      "reason": "countCap",
+      "bytes": 75510
      }
     ],
-    "remaining_items": 10,
-    "remaining_bytes": 982486,
+    "remaining_items": 21,
+    "remaining_bytes": 4139042,
     "over_budget_with_pinned_only": false
    }
   },
@@ -3889,23 +3539,53 @@
    "expected": {
     "retirements": [
      {
-      "id": "c232-7",
+      "id": "c19-18",
       "reason": "countCap",
-      "bytes": 4288256
+      "bytes": 41858
      },
      {
-      "id": "c237-15",
+      "id": "c229-11",
       "reason": "countCap",
-      "bytes": 120992
+      "bytes": 129801
      },
      {
       "id": "c875-12",
       "reason": "softLimitBackedUp",
       "bytes": 3578170
+     },
+     {
+      "id": "c691-14",
+      "reason": "hardLimitBackedUp",
+      "bytes": 199136
+     },
+     {
+      "id": "c843-19",
+      "reason": "hardLimitBackedUp",
+      "bytes": 198534
+     },
+     {
+      "id": "c263-9",
+      "reason": "hardLimitBackedUp",
+      "bytes": 174571
+     },
+     {
+      "id": "c760-6",
+      "reason": "hardLimitBackedUp",
+      "bytes": 122417
+     },
+     {
+      "id": "c264-2",
+      "reason": "hardLimitBackedUp",
+      "bytes": 118818
+     },
+     {
+      "id": "c815-16",
+      "reason": "hardLimitBackedUp",
+      "bytes": 53778
      }
     ],
-    "remaining_items": 17,
-    "remaining_bytes": 2296609,
+    "remaining_items": 11,
+    "remaining_bytes": 5666944,
     "over_budget_with_pinned_only": false
    }
   },
@@ -4185,49 +3865,14 @@
       "bytes": 128150
      },
      {
-      "id": "c943-10",
-      "reason": "countCap",
-      "bytes": 101285
-     },
-     {
-      "id": "c566-15",
-      "reason": "countCap",
-      "bytes": 124704
-     },
-     {
-      "id": "c892-2",
-      "reason": "countCap",
-      "bytes": 74884
-     },
-     {
-      "id": "c124-24",
-      "reason": "countCap",
-      "bytes": 162903
-     },
-     {
       "id": "c350-3",
       "reason": "countCap",
       "bytes": 51988
      },
      {
-      "id": "c673-8",
-      "reason": "countCap",
-      "bytes": 134486
-     },
-     {
       "id": "c966-26",
       "reason": "countCap",
       "bytes": 152869
-     },
-     {
-      "id": "c183-16",
-      "reason": "countCap",
-      "bytes": 130837
-     },
-     {
-      "id": "c116-33",
-      "reason": "countCap",
-      "bytes": 22157
      },
      {
       "id": "c125-0",
@@ -4245,11 +3890,6 @@
       "bytes": 143670
      },
      {
-      "id": "c589-7",
-      "reason": "countCap",
-      "bytes": 13513
-     },
-     {
       "id": "c717-23",
       "reason": "countCap",
       "bytes": 150120
@@ -4265,23 +3905,58 @@
       "bytes": 194246
      },
      {
-      "id": "c210-29",
-      "reason": "countCap",
-      "bytes": 167017
-     },
-     {
       "id": "c228-11",
       "reason": "countCap",
       "bytes": 187295
      },
      {
+      "id": "c983-1",
+      "reason": "countCap",
+      "bytes": 168595
+     },
+     {
+      "id": "c34-6",
+      "reason": "countCap",
+      "bytes": 85714
+     },
+     {
+      "id": "c116-36",
+      "reason": "countCap",
+      "bytes": 89681
+     },
+     {
+      "id": "c390-34",
+      "reason": "countCap",
+      "bytes": 119417
+     },
+     {
+      "id": "c60-31",
+      "reason": "countCap",
+      "bytes": 136353
+     },
+     {
+      "id": "c394-20",
+      "reason": "countCap",
+      "bytes": 186935
+     },
+     {
       "id": "c975-35",
-      "reason": "softLimitBackedUp",
+      "reason": "countCap",
       "bytes": 4028645
+     },
+     {
+      "id": "c573-30",
+      "reason": "countCap",
+      "bytes": 6218
+     },
+     {
+      "id": "c140-14",
+      "reason": "countCap",
+      "bytes": 20332
      }
     ],
-    "remaining_items": 17,
-    "remaining_bytes": 3818348,
+    "remaining_items": 18,
+    "remaining_bytes": 3936889,
     "over_budget_with_pinned_only": false
    }
   },
@@ -4423,18 +4098,13 @@
    "expected": {
     "retirements": [
      {
-      "id": "c799-13",
-      "reason": "countCap",
-      "bytes": 103321
-     },
-     {
       "id": "c955-5",
       "reason": "countCap",
       "bytes": 28193
      },
      {
       "id": "c387-4",
-      "reason": "hardLimitBackedUp",
+      "reason": "countCap",
       "bytes": 196600
      },
      {
@@ -4471,20 +4141,10 @@
       "id": "c210-2",
       "reason": "hardLimitBackedUp",
       "bytes": 4106
-     },
-     {
-      "id": "c385-11",
-      "reason": "hardLimitUnsynced",
-      "bytes": 46834
-     },
-     {
-      "id": "c408-6",
-      "reason": "hardLimitUnsynced",
-      "bytes": 2681409
      }
     ],
-    "remaining_items": 6,
-    "remaining_bytes": 714921,
+    "remaining_items": 9,
+    "remaining_bytes": 3546485,
     "over_budget_with_pinned_only": false
    }
   },
@@ -4743,24 +4403,9 @@
       "bytes": 156299
      },
      {
-      "id": "c283-18",
-      "reason": "countCap",
-      "bytes": 171430
-     },
-     {
-      "id": "c704-30",
-      "reason": "countCap",
-      "bytes": 7183
-     },
-     {
       "id": "c533-10",
       "reason": "countCap",
       "bytes": 175792
-     },
-     {
-      "id": "c903-19",
-      "reason": "countCap",
-      "bytes": 150349
      },
      {
       "id": "c227-21",
@@ -4768,44 +4413,9 @@
       "bytes": 110797
      },
      {
-      "id": "c668-2",
-      "reason": "countCap",
-      "bytes": 68984
-     },
-     {
-      "id": "c162-27",
-      "reason": "countCap",
-      "bytes": 20712
-     },
-     {
-      "id": "c462-12",
-      "reason": "countCap",
-      "bytes": 174079
-     },
-     {
-      "id": "c751-14",
-      "reason": "countCap",
-      "bytes": 2072
-     },
-     {
       "id": "c53-6",
       "reason": "countCap",
       "bytes": 137422
-     },
-     {
-      "id": "c650-1",
-      "reason": "countCap",
-      "bytes": 98750
-     },
-     {
-      "id": "c664-31",
-      "reason": "countCap",
-      "bytes": 61774
-     },
-     {
-      "id": "c756-24",
-      "reason": "countCap",
-      "bytes": 88332
      },
      {
       "id": "c228-4",
@@ -4828,28 +4438,23 @@
       "bytes": 92914
      },
      {
-      "id": "c995-3",
-      "reason": "countCap",
-      "bytes": 47256
-     },
-     {
-      "id": "c131-15",
-      "reason": "countCap",
-      "bytes": 134946
-     },
-     {
       "id": "c611-29",
       "reason": "countCap",
       "bytes": 153592
      },
      {
       "id": "c707-25",
-      "reason": "softLimitBackedUp",
+      "reason": "countCap",
       "bytes": 3719932
+     },
+     {
+      "id": "c703-0",
+      "reason": "countCap",
+      "bytes": 45355
      }
     ],
-    "remaining_items": 12,
-    "remaining_bytes": 1233092,
+    "remaining_items": 23,
+    "remaining_bytes": 2213604,
     "over_budget_with_pinned_only": false
    }
   },
@@ -5022,23 +4627,23 @@
       "bytes": 33840
      },
      {
-      "id": "c374-9",
+      "id": "c91-1",
       "reason": "countCap",
-      "bytes": 150360
+      "bytes": 150147
      },
      {
-      "id": "c143-16",
+      "id": "c106-14",
       "reason": "countCap",
-      "bytes": 132884
+      "bytes": 158264
      },
      {
-      "id": "c233-19",
+      "id": "c118-12",
       "reason": "countCap",
-      "bytes": 170931
+      "bytes": 27951
      }
     ],
     "remaining_items": 16,
-    "remaining_bytes": 6380225,
+    "remaining_bytes": 6498038,
     "over_budget_with_pinned_only": false
    }
   },
@@ -5180,34 +4785,19 @@
    "expected": {
     "retirements": [
      {
-      "id": "c328-16",
+      "id": "c108-6",
       "reason": "countCap",
-      "bytes": 20300
-     },
-     {
-      "id": "c348-8",
-      "reason": "countCap",
-      "bytes": 179123
-     },
-     {
-      "id": "c400-2",
-      "reason": "countCap",
-      "bytes": 165878
-     },
-     {
-      "id": "c64-12",
-      "reason": "hardLimitBackedUp",
-      "bytes": 1090936
+      "bytes": 104830
      },
      {
       "id": "c885-7",
-      "reason": "hardLimitBackedUp",
+      "reason": "countCap",
       "bytes": 175470
      },
      {
-      "id": "c108-6",
-      "reason": "hardLimitBackedUp",
-      "bytes": 104830
+      "id": "c64-12",
+      "reason": "countCap",
+      "bytes": 1090936
      },
      {
       "id": "c170-11",
@@ -5228,30 +4818,10 @@
       "id": "c549-4",
       "reason": "hardLimitBackedUp",
       "bytes": 14417
-     },
-     {
-      "id": "c686-15",
-      "reason": "hardLimitUnsynced",
-      "bytes": 158263
-     },
-     {
-      "id": "c190-1",
-      "reason": "hardLimitUnsynced",
-      "bytes": 3744163
-     },
-     {
-      "id": "c720-3",
-      "reason": "hardLimitUnsynced",
-      "bytes": 4603778
-     },
-     {
-      "id": "c45-9",
-      "reason": "hardLimitUnsynced",
-      "bytes": 146554
      }
     ],
-    "remaining_items": 4,
-    "remaining_bytes": 2162481,
+    "remaining_items": 11,
+    "remaining_bytes": 11180540,
     "over_budget_with_pinned_only": false
    }
   },
@@ -5486,29 +5056,9 @@
    "expected": {
     "retirements": [
      {
-      "id": "c540-13",
-      "reason": "countCap",
-      "bytes": 128505
-     },
-     {
-      "id": "c647-3",
-      "reason": "countCap",
-      "bytes": 162138
-     },
-     {
-      "id": "c408-11",
-      "reason": "countCap",
-      "bytes": 14212
-     },
-     {
       "id": "c932-5",
       "reason": "countCap",
       "bytes": 26854
-     },
-     {
-      "id": "c189-7",
-      "reason": "countCap",
-      "bytes": 138462
      },
      {
       "id": "c881-9",
@@ -5521,18 +5071,18 @@
       "bytes": 20377
      },
      {
-      "id": "c816-15",
+      "id": "c790-17",
       "reason": "countCap",
-      "bytes": 11148
+      "bytes": 119697
      },
      {
-      "id": "c436-8",
+      "id": "c309-0",
       "reason": "countCap",
-      "bytes": 56229
+      "bytes": 196534
      }
     ],
-    "remaining_items": 10,
-    "remaining_bytes": 1198280,
+    "remaining_items": 14,
+    "remaining_bytes": 1392743,
     "over_budget_with_pinned_only": false
    }
   },
@@ -5872,34 +5422,9 @@
       "bytes": 33997
      },
      {
-      "id": "c787-4",
-      "reason": "countCap",
-      "bytes": 7975
-     },
-     {
-      "id": "c334-15",
-      "reason": "countCap",
-      "bytes": 169316
-     },
-     {
-      "id": "c441-3",
-      "reason": "countCap",
-      "bytes": 192133
-     },
-     {
       "id": "c531-12",
       "reason": "countCap",
       "bytes": 154119
-     },
-     {
-      "id": "c284-6",
-      "reason": "countCap",
-      "bytes": 62184
-     },
-     {
-      "id": "c217-2",
-      "reason": "countCap",
-      "bytes": 106100
      },
      {
       "id": "c255-14",
@@ -5907,43 +5432,28 @@
       "bytes": 110843
      },
      {
-      "id": "c451-5",
-      "reason": "countCap",
-      "bytes": 35609
-     },
-     {
-      "id": "c434-17",
-      "reason": "countCap",
-      "bytes": 4460572
-     },
-     {
       "id": "c567-7",
       "reason": "countCap",
       "bytes": 2182095
      },
      {
-      "id": "c371-13",
-      "reason": "hardLimitBackedUp",
-      "bytes": 189626
-     },
-     {
       "id": "c867-19",
-      "reason": "hardLimitBackedUp",
+      "reason": "countCap",
       "bytes": 133535
      },
      {
-      "id": "c289-20",
-      "reason": "hardLimitBackedUp",
-      "bytes": 77196
+      "id": "c371-13",
+      "reason": "countCap",
+      "bytes": 189626
      },
      {
-      "id": "c695-23",
-      "reason": "hardLimitUnsynced",
-      "bytes": 1716457
+      "id": "c289-20",
+      "reason": "countCap",
+      "bytes": 77196
      }
     ],
-    "remaining_items": 9,
-    "remaining_bytes": 1007939,
+    "remaining_items": 17,
+    "remaining_bytes": 7758285,
     "over_budget_with_pinned_only": false
    }
   },
@@ -6013,30 +5523,9 @@
     }
    ],
    "expected": {
-    "retirements": [
-     {
-      "id": "c753-5",
-      "reason": "countCap",
-      "bytes": 56601
-     },
-     {
-      "id": "c557-3",
-      "reason": "countCap",
-      "bytes": 50979
-     },
-     {
-      "id": "c999-2",
-      "reason": "countCap",
-      "bytes": 118201
-     },
-     {
-      "id": "c942-7",
-      "reason": "countCap",
-      "bytes": 123745
-     }
-    ],
-    "remaining_items": 4,
-    "remaining_bytes": 383378,
+    "retirements": [],
+    "remaining_items": 8,
+    "remaining_bytes": 732904,
     "over_budget_with_pinned_only": false
    }
   },
@@ -6211,40 +5700,10 @@
       "id": "c93-10",
       "reason": "hardLimitBackedUp",
       "bytes": 14089
-     },
-     {
-      "id": "c38-2",
-      "reason": "hardLimitUnsynced",
-      "bytes": 1650562
-     },
-     {
-      "id": "c460-3",
-      "reason": "hardLimitUnsynced",
-      "bytes": 151610
-     },
-     {
-      "id": "c570-7",
-      "reason": "hardLimitUnsynced",
-      "bytes": 44847
-     },
-     {
-      "id": "c238-14",
-      "reason": "hardLimitUnsynced",
-      "bytes": 3434558
-     },
-     {
-      "id": "c327-0",
-      "reason": "hardLimitUnsynced",
-      "bytes": 40262
-     },
-     {
-      "id": "c166-17",
-      "reason": "hardLimitUnsynced",
-      "bytes": 187161
      }
     ],
-    "remaining_items": 5,
-    "remaining_bytes": 2154245,
+    "remaining_items": 11,
+    "remaining_bytes": 7663245,
     "over_budget_with_pinned_only": false
    }
   },
@@ -6557,18 +6016,18 @@
       "bytes": 4736347
      },
      {
-      "id": "c928-4",
+      "id": "c317-10",
       "reason": "countCap",
-      "bytes": 79941
+      "bytes": 90132
      },
      {
-      "id": "c230-5",
+      "id": "c670-20",
       "reason": "countCap",
-      "bytes": 56216
+      "bytes": 33494
      }
     ],
     "remaining_items": 22,
-    "remaining_bytes": 1716970,
+    "remaining_bytes": 1729501,
     "over_budget_with_pinned_only": false
    }
   },
@@ -6856,23 +6315,23 @@
       "bytes": 158210
      },
      {
-      "id": "c460-23",
+      "id": "c691-19",
       "reason": "countCap",
-      "bytes": 189635
+      "bytes": 57742
      },
      {
-      "id": "c833-9",
+      "id": "c469-7",
       "reason": "countCap",
-      "bytes": 159019
+      "bytes": 165673
      },
      {
-      "id": "c678-12",
+      "id": "c467-22",
       "reason": "countCap",
-      "bytes": 43461
+      "bytes": 114434
      }
     ],
     "remaining_items": 20,
-    "remaining_bytes": 4530716,
+    "remaining_bytes": 4584982,
     "over_budget_with_pinned_only": false
    }
   },
@@ -7026,33 +6485,28 @@
       "bytes": 89332
      },
      {
-      "id": "c126-6",
-      "reason": "countCap",
-      "bytes": 172111
-     },
-     {
       "id": "c50-1",
       "reason": "countCap",
       "bytes": 132145
      },
      {
-      "id": "c805-4",
+      "id": "c142-0",
       "reason": "countCap",
-      "bytes": 17796
-     },
-     {
-      "id": "c374-3",
-      "reason": "countCap",
-      "bytes": 178765
+      "bytes": 90504
      },
      {
       "id": "c212-13",
-      "reason": "softLimitBackedUp",
+      "reason": "countCap",
       "bytes": 4277484
+     },
+     {
+      "id": "c500-15",
+      "reason": "countCap",
+      "bytes": 134830
      }
     ],
-    "remaining_items": 13,
-    "remaining_bytes": 2733779,
+    "remaining_items": 14,
+    "remaining_bytes": 2877117,
     "over_budget_with_pinned_only": false
    }
   },
@@ -7299,11 +6753,6 @@
    "expected": {
     "retirements": [
      {
-      "id": "c411-28",
-      "reason": "countCap",
-      "bytes": 2242966
-     },
-     {
       "id": "c935-7",
       "reason": "countCap",
       "bytes": 44793
@@ -7312,21 +6761,6 @@
       "id": "c400-29",
       "reason": "countCap",
       "bytes": 43846
-     },
-     {
-      "id": "c353-30",
-      "reason": "countCap",
-      "bytes": 186068
-     },
-     {
-      "id": "c648-22",
-      "reason": "countCap",
-      "bytes": 115476
-     },
-     {
-      "id": "c131-20",
-      "reason": "countCap",
-      "bytes": 48879
      },
      {
       "id": "c328-27",
@@ -7339,104 +6773,29 @@
       "bytes": 136316
      },
      {
-      "id": "c1-4",
-      "reason": "countCap",
-      "bytes": 167265
-     },
-     {
-      "id": "c309-3",
-      "reason": "countCap",
-      "bytes": 186966
-     },
-     {
-      "id": "c155-26",
-      "reason": "countCap",
-      "bytes": 155388
-     },
-     {
-      "id": "c609-16",
-      "reason": "countCap",
-      "bytes": 2974645
-     },
-     {
       "id": "c75-32",
       "reason": "countCap",
       "bytes": 159392
      },
      {
-      "id": "c20-6",
-      "reason": "countCap",
-      "bytes": 168625
-     },
-     {
-      "id": "c978-19",
-      "reason": "countCap",
-      "bytes": 21209
-     },
-     {
       "id": "c757-10",
-      "reason": "hardLimitBackedUp",
+      "reason": "countCap",
       "bytes": 161083
      },
      {
       "id": "c502-17",
-      "reason": "hardLimitBackedUp",
+      "reason": "countCap",
       "bytes": 141690
      },
      {
       "id": "c811-18",
-      "reason": "hardLimitBackedUp",
+      "reason": "countCap",
       "bytes": 53294
-     },
-     {
-      "id": "c955-12",
-      "reason": "hardLimitUnsynced",
-      "bytes": 88587
-     },
-     {
-      "id": "c930-5",
-      "reason": "hardLimitUnsynced",
-      "bytes": 12108
-     },
-     {
-      "id": "c995-11",
-      "reason": "hardLimitUnsynced",
-      "bytes": 17451
-     },
-     {
-      "id": "c571-0",
-      "reason": "hardLimitUnsynced",
-      "bytes": 192545
-     },
-     {
-      "id": "c433-25",
-      "reason": "hardLimitUnsynced",
-      "bytes": 197564
-     },
-     {
-      "id": "c542-2",
-      "reason": "hardLimitUnsynced",
-      "bytes": 164109
-     },
-     {
-      "id": "c795-31",
-      "reason": "hardLimitUnsynced",
-      "bytes": 119330
-     },
-     {
-      "id": "c597-14",
-      "reason": "hardLimitUnsynced",
-      "bytes": 153002
-     },
-     {
-      "id": "c651-8",
-      "reason": "hardLimitUnsynced",
-      "bytes": 73617
      }
     ],
-    "remaining_items": 6,
-    "remaining_bytes": 5396984,
-    "over_budget_with_pinned_only": true
+    "remaining_items": 25,
+    "remaining_bytes": 12682784,
+    "over_budget_with_pinned_only": false
    }
   },
   {
@@ -7727,11 +7086,6 @@
       "bytes": 20151
      },
      {
-      "id": "c146-11",
-      "reason": "countCap",
-      "bytes": 175412
-     },
-     {
       "id": "c544-15",
       "reason": "countCap",
       "bytes": 194603
@@ -7740,11 +7094,6 @@
       "id": "c961-13",
       "reason": "countCap",
       "bytes": 106311
-     },
-     {
-      "id": "c316-9",
-      "reason": "countCap",
-      "bytes": 81956
      },
      {
       "id": "c540-37",
@@ -7757,34 +7106,9 @@
       "bytes": 25253
      },
      {
-      "id": "c309-31",
-      "reason": "countCap",
-      "bytes": 19553
-     },
-     {
       "id": "c187-33",
       "reason": "countCap",
       "bytes": 132339
-     },
-     {
-      "id": "c48-2",
-      "reason": "countCap",
-      "bytes": 25740
-     },
-     {
-      "id": "c528-4",
-      "reason": "countCap",
-      "bytes": 118950
-     },
-     {
-      "id": "c550-18",
-      "reason": "countCap",
-      "bytes": 16092
-     },
-     {
-      "id": "c650-34",
-      "reason": "countCap",
-      "bytes": 176294
      },
      {
       "id": "c616-12",
@@ -7797,16 +7121,6 @@
       "bytes": 2854650
      },
      {
-      "id": "c532-25",
-      "reason": "countCap",
-      "bytes": 54575
-     },
-     {
-      "id": "c616-23",
-      "reason": "countCap",
-      "bytes": 75190
-     },
-     {
       "id": "c701-30",
       "reason": "countCap",
       "bytes": 197294
@@ -7817,43 +7131,33 @@
       "bytes": 72273
      },
      {
-      "id": "c205-22",
-      "reason": "countCap",
-      "bytes": 163878
-     },
-     {
       "id": "c467-10",
       "reason": "countCap",
       "bytes": 21667
      },
      {
-      "id": "c941-8",
-      "reason": "countCap",
-      "bytes": 110290
-     },
-     {
-      "id": "c806-29",
-      "reason": "countCap",
-      "bytes": 1160247
-     },
-     {
-      "id": "c489-14",
-      "reason": "countCap",
-      "bytes": 169663
-     },
-     {
-      "id": "c0-16",
-      "reason": "countCap",
-      "bytes": 91398
-     },
-     {
       "id": "c359-27",
       "reason": "countCap",
       "bytes": 2989579
+     },
+     {
+      "id": "c41-3",
+      "reason": "countCap",
+      "bytes": 21902
+     },
+     {
+      "id": "c142-0",
+      "reason": "countCap",
+      "bytes": 113845
+     },
+     {
+      "id": "c573-7",
+      "reason": "countCap",
+      "bytes": 197654
      }
     ],
-    "remaining_items": 11,
-    "remaining_bytes": 1264353,
+    "remaining_items": 22,
+    "remaining_bytes": 3370190,
     "over_budget_with_pinned_only": false
    }
   },
@@ -8000,34 +7304,14 @@
       "bytes": 173592
      },
      {
-      "id": "c120-9",
-      "reason": "countCap",
-      "bytes": 42218
-     },
-     {
       "id": "c654-4",
       "reason": "countCap",
       "bytes": 166285
      },
      {
-      "id": "c372-13",
-      "reason": "countCap",
-      "bytes": 146836
-     },
-     {
-      "id": "c896-10",
-      "reason": "countCap",
-      "bytes": 8640
-     },
-     {
       "id": "c164-1",
       "reason": "countCap",
       "bytes": 87354
-     },
-     {
-      "id": "c166-17",
-      "reason": "countCap",
-      "bytes": 37252
      },
      {
       "id": "c913-3",
@@ -8048,10 +7332,15 @@
       "id": "c643-15",
       "reason": "countCap",
       "bytes": 6681
+     },
+     {
+      "id": "c51-16",
+      "reason": "countCap",
+      "bytes": 37065
      }
     ],
-    "remaining_items": 7,
-    "remaining_bytes": 803747,
+    "remaining_items": 10,
+    "remaining_bytes": 1001628,
     "over_budget_with_pinned_only": false
    }
   },
@@ -8296,16 +7585,6 @@
       "bytes": 134000
      },
      {
-      "id": "c634-11",
-      "reason": "countCap",
-      "bytes": 151284
-     },
-     {
-      "id": "c107-8",
-      "reason": "countCap",
-      "bytes": 110970
-     },
-     {
       "id": "c659-19",
       "reason": "countCap",
       "bytes": 79712
@@ -8326,11 +7605,6 @@
       "bytes": 21048
      },
      {
-      "id": "c255-7",
-      "reason": "countCap",
-      "bytes": 48604
-     },
-     {
       "id": "c425-22",
       "reason": "countCap",
       "bytes": 184877
@@ -8346,34 +7620,14 @@
       "bytes": 164540
      },
      {
-      "id": "c50-31",
-      "reason": "countCap",
-      "bytes": 34907
-     },
-     {
       "id": "c131-0",
       "reason": "countCap",
       "bytes": 84572
      },
      {
-      "id": "c339-30",
-      "reason": "countCap",
-      "bytes": 27821
-     },
-     {
       "id": "c943-17",
       "reason": "countCap",
       "bytes": 122106
-     },
-     {
-      "id": "c41-16",
-      "reason": "countCap",
-      "bytes": 76279
-     },
-     {
-      "id": "c678-25",
-      "reason": "countCap",
-      "bytes": 126160
      },
      {
       "id": "c250-13",
@@ -8386,28 +7640,23 @@
       "bytes": 62764
      },
      {
-      "id": "c717-9",
-      "reason": "countCap",
-      "bytes": 3889114
-     },
-     {
-      "id": "c722-12",
-      "reason": "countCap",
-      "bytes": 63491
-     },
-     {
       "id": "c549-5",
       "reason": "countCap",
       "bytes": 44469
      },
      {
-      "id": "c385-10",
+      "id": "c410-1",
       "reason": "countCap",
-      "bytes": 26902
+      "bytes": 44499
+     },
+     {
+      "id": "c150-26",
+      "reason": "countCap",
+      "bytes": 5498
      }
     ],
-    "remaining_items": 9,
-    "remaining_bytes": 614526,
+    "remaining_items": 17,
+    "remaining_bytes": 5120061,
     "over_budget_with_pinned_only": false
    }
   },
@@ -8792,16 +8041,6 @@
       "bytes": 31883
      },
      {
-      "id": "c593-4",
-      "reason": "countCap",
-      "bytes": 181845
-     },
-     {
-      "id": "c124-35",
-      "reason": "countCap",
-      "bytes": 152992
-     },
-     {
       "id": "c2-24",
       "reason": "countCap",
       "bytes": 85366
@@ -8812,24 +8051,9 @@
       "bytes": 33780
      },
      {
-      "id": "c31-12",
-      "reason": "countCap",
-      "bytes": 42578
-     },
-     {
-      "id": "c566-14",
-      "reason": "countCap",
-      "bytes": 68031
-     },
-     {
       "id": "c308-15",
       "reason": "countCap",
       "bytes": 169521
-     },
-     {
-      "id": "c857-27",
-      "reason": "countCap",
-      "bytes": 62049
      },
      {
       "id": "c868-21",
@@ -8837,34 +8061,14 @@
       "bytes": 1077173
      },
      {
-      "id": "c930-5",
-      "reason": "countCap",
-      "bytes": 179260
-     },
-     {
       "id": "c972-29",
       "reason": "countCap",
       "bytes": 184619
      },
      {
-      "id": "c6-3",
-      "reason": "countCap",
-      "bytes": 78867
-     },
-     {
-      "id": "c514-23",
-      "reason": "countCap",
-      "bytes": 78958
-     },
-     {
       "id": "c113-36",
       "reason": "countCap",
       "bytes": 107064
-     },
-     {
-      "id": "c484-9",
-      "reason": "countCap",
-      "bytes": 48440
      },
      {
       "id": "c573-28",
@@ -8877,11 +8081,6 @@
       "bytes": 192752
      },
      {
-      "id": "c841-10",
-      "reason": "countCap",
-      "bytes": 133449
-     },
-     {
       "id": "c651-32",
       "reason": "countCap",
       "bytes": 50252
@@ -8892,13 +8091,33 @@
       "bytes": 83946
      },
      {
+      "id": "c319-19",
+      "reason": "countCap",
+      "bytes": 152225
+     },
+     {
+      "id": "c624-20",
+      "reason": "countCap",
+      "bytes": 38144
+     },
+     {
+      "id": "c957-7",
+      "reason": "countCap",
+      "bytes": 90076
+     },
+     {
+      "id": "c850-26",
+      "reason": "countCap",
+      "bytes": 11621
+     },
+     {
       "id": "c879-31",
-      "reason": "softLimitBackedUp",
+      "reason": "countCap",
       "bytes": 4956596
      }
     ],
-    "remaining_items": 14,
-    "remaining_bytes": 2652638,
+    "remaining_items": 20,
+    "remaining_bytes": 3387041,
     "over_budget_with_pinned_only": false
    }
   },
@@ -8983,21 +8202,11 @@
       "id": "c627-4",
       "reason": "hardLimitBackedUp",
       "bytes": 21768
-     },
-     {
-      "id": "c739-7",
-      "reason": "hardLimitUnsynced",
-      "bytes": 83453
-     },
-     {
-      "id": "c66-6",
-      "reason": "hardLimitUnsynced",
-      "bytes": 58759
      }
     ],
-    "remaining_items": 3,
-    "remaining_bytes": 6229127,
-    "over_budget_with_pinned_only": true
+    "remaining_items": 5,
+    "remaining_bytes": 6371339,
+    "over_budget_with_pinned_only": false
    }
   },
   {
@@ -9229,16 +8438,6 @@
    "expected": {
     "retirements": [
      {
-      "id": "c454-25",
-      "reason": "countCap",
-      "bytes": 17985
-     },
-     {
-      "id": "c595-20",
-      "reason": "countCap",
-      "bytes": 175736
-     },
-     {
       "id": "c345-0",
       "reason": "countCap",
       "bytes": 39089
@@ -9259,14 +8458,19 @@
       "bytes": 130232
      },
      {
-      "id": "c864-13",
+      "id": "c378-5",
       "reason": "countCap",
-      "bytes": 82693
+      "bytes": 128953
      },
      {
       "id": "c511-23",
-      "reason": "softLimitBackedUp",
+      "reason": "countCap",
       "bytes": 2170143
+     },
+     {
+      "id": "c648-15",
+      "reason": "countCap",
+      "bytes": 159016
      },
      {
       "id": "c427-7",
@@ -9274,19 +8478,9 @@
       "bytes": 173848
      },
      {
-      "id": "c648-15",
-      "reason": "hardLimitBackedUp",
-      "bytes": 159016
-     },
-     {
       "id": "c918-1",
       "reason": "hardLimitBackedUp",
       "bytes": 155475
-     },
-     {
-      "id": "c378-5",
-      "reason": "hardLimitBackedUp",
-      "bytes": 128953
      },
      {
       "id": "c330-6",
@@ -9307,35 +8501,10 @@
       "id": "c874-12",
       "reason": "hardLimitBackedUp",
       "bytes": 20085
-     },
-     {
-      "id": "c489-16",
-      "reason": "hardLimitUnsynced",
-      "bytes": 47493
-     },
-     {
-      "id": "c688-14",
-      "reason": "hardLimitUnsynced",
-      "bytes": 116243
-     },
-     {
-      "id": "c304-2",
-      "reason": "hardLimitUnsynced",
-      "bytes": 88570
-     },
-     {
-      "id": "c175-18",
-      "reason": "hardLimitUnsynced",
-      "bytes": 142863
-     },
-     {
-      "id": "c760-11",
-      "reason": "hardLimitUnsynced",
-      "bytes": 150976
      }
     ],
-    "remaining_items": 10,
-    "remaining_bytes": 2233135,
+    "remaining_items": 18,
+    "remaining_bytes": 3055694,
     "over_budget_with_pinned_only": false
    }
   },
@@ -9375,15 +8544,10 @@
       "id": "c371-0",
       "reason": "softLimitBackedUp",
       "bytes": 3451477
-     },
-     {
-      "id": "c313-2",
-      "reason": "hardLimitUnsynced",
-      "bytes": 2281617
      }
     ],
-    "remaining_items": 1,
-    "remaining_bytes": 119765,
+    "remaining_items": 2,
+    "remaining_bytes": 2401382,
     "over_budget_with_pinned_only": false
    }
   },
@@ -9670,29 +8834,9 @@
       "bytes": 35688
      },
      {
-      "id": "c323-25",
-      "reason": "countCap",
-      "bytes": 13594
-     },
-     {
       "id": "c302-23",
       "reason": "countCap",
       "bytes": 143269
-     },
-     {
-      "id": "c224-29",
-      "reason": "countCap",
-      "bytes": 113142
-     },
-     {
-      "id": "c300-32",
-      "reason": "countCap",
-      "bytes": 172837
-     },
-     {
-      "id": "c776-36",
-      "reason": "countCap",
-      "bytes": 116614
      },
      {
       "id": "c275-33",
@@ -9700,103 +8844,38 @@
       "bytes": 8581
      },
      {
-      "id": "c958-1",
-      "reason": "countCap",
-      "bytes": 13530
-     },
-     {
-      "id": "c126-34",
-      "reason": "countCap",
-      "bytes": 28052
-     },
-     {
-      "id": "c535-21",
-      "reason": "countCap",
-      "bytes": 140472
-     },
-     {
-      "id": "c745-26",
-      "reason": "countCap",
-      "bytes": 136073
-     },
-     {
-      "id": "c567-5",
-      "reason": "countCap",
-      "bytes": 4915214
-     },
-     {
-      "id": "c375-4",
-      "reason": "softLimitBackedUp",
-      "bytes": 4391879
-     },
-     {
-      "id": "c56-2",
-      "reason": "hardLimitBackedUp",
-      "bytes": 180202
-     },
-     {
-      "id": "c937-37",
-      "reason": "hardLimitBackedUp",
-      "bytes": 108236
-     },
-     {
-      "id": "c232-22",
-      "reason": "hardLimitBackedUp",
-      "bytes": 104564
-     },
-     {
-      "id": "c579-28",
-      "reason": "hardLimitBackedUp",
-      "bytes": 82862
-     },
-     {
       "id": "c822-8",
-      "reason": "hardLimitBackedUp",
+      "reason": "countCap",
       "bytes": 16411
      },
      {
-      "id": "c636-18",
-      "reason": "hardLimitUnsynced",
-      "bytes": 55723
+      "id": "c579-28",
+      "reason": "countCap",
+      "bytes": 82862
      },
      {
-      "id": "c4-19",
-      "reason": "hardLimitUnsynced",
-      "bytes": 71453
+      "id": "c937-37",
+      "reason": "countCap",
+      "bytes": 108236
      },
      {
-      "id": "c174-9",
-      "reason": "hardLimitUnsynced",
-      "bytes": 39961
+      "id": "c375-4",
+      "reason": "countCap",
+      "bytes": 4391879
      },
      {
-      "id": "c899-24",
-      "reason": "hardLimitUnsynced",
-      "bytes": 99984
+      "id": "c232-22",
+      "reason": "countCap",
+      "bytes": 104564
      },
      {
-      "id": "c262-15",
-      "reason": "hardLimitUnsynced",
-      "bytes": 37401
-     },
-     {
-      "id": "c3-0",
-      "reason": "hardLimitUnsynced",
-      "bytes": 173541
-     },
-     {
-      "id": "c667-10",
-      "reason": "hardLimitUnsynced",
-      "bytes": 174987
-     },
-     {
-      "id": "c803-27",
-      "reason": "hardLimitUnsynced",
-      "bytes": 3872417
+      "id": "c56-2",
+      "reason": "countCap",
+      "bytes": 180202
      }
     ],
-    "remaining_items": 12,
-    "remaining_bytes": 2821396,
+    "remaining_items": 29,
+    "remaining_bytes": 12996391,
     "over_budget_with_pinned_only": false
    }
   },
@@ -10190,23 +9269,23 @@
       "bytes": 170672
      },
      {
-      "id": "c306-2",
-      "reason": "countCap",
-      "bytes": 180434
-     },
-     {
       "id": "c99-11",
-      "reason": "softLimitBackedUp",
+      "reason": "countCap",
       "bytes": 1799080
      },
      {
       "id": "c256-10",
       "reason": "hardLimitBackedUp",
       "bytes": 1058666
+     },
+     {
+      "id": "c519-4",
+      "reason": "hardLimitBackedUp",
+      "bytes": 166922
      }
     ],
     "remaining_items": 30,
-    "remaining_bytes": 8419545,
+    "remaining_bytes": 8433057,
     "over_budget_with_pinned_only": false
    }
   },
@@ -10458,16 +9537,6 @@
       "bytes": 6103
      },
      {
-      "id": "c852-14",
-      "reason": "countCap",
-      "bytes": 184056
-     },
-     {
-      "id": "c866-6",
-      "reason": "countCap",
-      "bytes": 51919
-     },
-     {
       "id": "c216-2",
       "reason": "countCap",
       "bytes": 60930
@@ -10483,19 +9552,9 @@
       "bytes": 176222
      },
      {
-      "id": "c82-7",
-      "reason": "countCap",
-      "bytes": 55808
-     },
-     {
       "id": "c213-12",
       "reason": "countCap",
       "bytes": 14362
-     },
-     {
-      "id": "c285-3",
-      "reason": "countCap",
-      "bytes": 124981
      },
      {
       "id": "c522-16",
@@ -10518,28 +9577,38 @@
       "bytes": 29451
      },
      {
-      "id": "c590-11",
-      "reason": "countCap",
-      "bytes": 1817257
-     },
-     {
       "id": "c609-18",
       "reason": "countCap",
       "bytes": 51566
      },
      {
-      "id": "c578-10",
-      "reason": "countCap",
-      "bytes": 177826
-     },
-     {
       "id": "c987-19",
       "reason": "countCap",
       "bytes": 39855
+     },
+     {
+      "id": "c44-29",
+      "reason": "countCap",
+      "bytes": 1316829
+     },
+     {
+      "id": "c723-17",
+      "reason": "countCap",
+      "bytes": 193363
+     },
+     {
+      "id": "c556-13",
+      "reason": "countCap",
+      "bytes": 170912
+     },
+     {
+      "id": "c509-4",
+      "reason": "countCap",
+      "bytes": 163965
      }
     ],
-    "remaining_items": 16,
-    "remaining_bytes": 3162303,
+    "remaining_items": 18,
+    "remaining_bytes": 3729081,
     "over_budget_with_pinned_only": false
    }
   },
@@ -10785,26 +9854,6 @@
       "bytes": 177698
      },
      {
-      "id": "c297-2",
-      "reason": "countCap",
-      "bytes": 133685
-     },
-     {
-      "id": "c989-25",
-      "reason": "countCap",
-      "bytes": 39969
-     },
-     {
-      "id": "c53-23",
-      "reason": "countCap",
-      "bytes": 14508
-     },
-     {
-      "id": "c80-3",
-      "reason": "countCap",
-      "bytes": 60694
-     },
-     {
       "id": "c638-4",
       "reason": "countCap",
       "bytes": 19767
@@ -10825,24 +9874,9 @@
       "bytes": 163740
      },
      {
-      "id": "c222-29",
-      "reason": "countCap",
-      "bytes": 58240
-     },
-     {
-      "id": "c988-22",
-      "reason": "countCap",
-      "bytes": 3879657
-     },
-     {
       "id": "c366-21",
       "reason": "countCap",
       "bytes": 139579
-     },
-     {
-      "id": "c895-0",
-      "reason": "countCap",
-      "bytes": 121727
      },
      {
       "id": "c145-10",
@@ -10850,38 +9884,18 @@
       "bytes": 69163
      },
      {
-      "id": "c633-20",
+      "id": "c773-11",
       "reason": "countCap",
-      "bytes": 169022
+      "bytes": 59599
      },
      {
-      "id": "c357-18",
+      "id": "c96-1",
       "reason": "countCap",
-      "bytes": 2069489
-     },
-     {
-      "id": "c13-27",
-      "reason": "countCap",
-      "bytes": 6045
-     },
-     {
-      "id": "c580-13",
-      "reason": "countCap",
-      "bytes": 4537925
-     },
-     {
-      "id": "c812-8",
-      "reason": "countCap",
-      "bytes": 15665
-     },
-     {
-      "id": "c960-6",
-      "reason": "countCap",
-      "bytes": 35930
+      "bytes": 113311
      }
     ],
-    "remaining_items": 7,
-    "remaining_bytes": 727016,
+    "remaining_items": 18,
+    "remaining_bytes": 11696662,
     "over_budget_with_pinned_only": false
    }
   },
@@ -11070,21 +10084,6 @@
       "bytes": 61311
      },
      {
-      "id": "c314-2",
-      "reason": "countCap",
-      "bytes": 80206
-     },
-     {
-      "id": "c473-8",
-      "reason": "countCap",
-      "bytes": 193103
-     },
-     {
-      "id": "c960-5",
-      "reason": "countCap",
-      "bytes": 172162
-     },
-     {
       "id": "c79-0",
       "reason": "countCap",
       "bytes": 143246
@@ -11095,29 +10094,9 @@
       "bytes": 192940
      },
      {
-      "id": "c400-18",
-      "reason": "countCap",
-      "bytes": 2087768
-     },
-     {
       "id": "c929-3",
       "reason": "countCap",
       "bytes": 172679
-     },
-     {
-      "id": "c72-9",
-      "reason": "countCap",
-      "bytes": 65747
-     },
-     {
-      "id": "c246-10",
-      "reason": "countCap",
-      "bytes": 26009
-     },
-     {
-      "id": "c235-1",
-      "reason": "countCap",
-      "bytes": 72792
      },
      {
       "id": "c706-4",
@@ -11135,38 +10114,23 @@
       "bytes": 16114
      },
      {
-      "id": "c151-21",
-      "reason": "countCap",
-      "bytes": 122121
-     },
-     {
-      "id": "c282-6",
-      "reason": "countCap",
-      "bytes": 175999
-     },
-     {
-      "id": "c664-16",
-      "reason": "countCap",
-      "bytes": 133920
-     },
-     {
       "id": "c960-12",
       "reason": "countCap",
       "bytes": 112864
      },
      {
-      "id": "c321-22",
-      "reason": "countCap",
-      "bytes": 16746
-     },
-     {
       "id": "c394-13",
       "reason": "countCap",
       "bytes": 1605232
+     },
+     {
+      "id": "c582-20",
+      "reason": "countCap",
+      "bytes": 89726
      }
     ],
-    "remaining_items": 4,
-    "remaining_bytes": 2920445,
+    "remaining_items": 14,
+    "remaining_bytes": 5977292,
     "over_budget_with_pinned_only": false
    }
   },
@@ -11485,19 +10449,9 @@
       "bytes": 184604
      },
      {
-      "id": "c628-23",
-      "reason": "countCap",
-      "bytes": 31692
-     },
-     {
       "id": "c88-13",
       "reason": "countCap",
       "bytes": 12984
-     },
-     {
-      "id": "c989-35",
-      "reason": "countCap",
-      "bytes": 153122
      },
      {
       "id": "c123-8",
@@ -11510,16 +10464,6 @@
       "bytes": 2660
      },
      {
-      "id": "c981-2",
-      "reason": "countCap",
-      "bytes": 64570
-     },
-     {
-      "id": "c665-28",
-      "reason": "countCap",
-      "bytes": 39504
-     },
-     {
       "id": "c866-21",
       "reason": "countCap",
       "bytes": 65451
@@ -11528,11 +10472,6 @@
       "id": "c701-20",
       "reason": "countCap",
       "bytes": 757
-     },
-     {
-      "id": "c787-0",
-      "reason": "countCap",
-      "bytes": 6162
      },
      {
       "id": "c799-10",
@@ -11545,33 +10484,33 @@
       "bytes": 196144
      },
      {
-      "id": "c847-30",
+      "id": "c470-18",
       "reason": "countCap",
-      "bytes": 159389
-     },
-     {
-      "id": "c392-3",
-      "reason": "countCap",
-      "bytes": 177206
-     },
-     {
-      "id": "c831-37",
-      "reason": "softLimitBackedUp",
-      "bytes": 4614263
+      "bytes": 106349
      },
      {
       "id": "c66-24",
-      "reason": "hardLimitBackedUp",
+      "reason": "countCap",
       "bytes": 156183
      },
      {
-      "id": "c470-18",
-      "reason": "hardLimitBackedUp",
-      "bytes": 106349
+      "id": "c831-37",
+      "reason": "countCap",
+      "bytes": 4614263
+     },
+     {
+      "id": "c978-14",
+      "reason": "countCap",
+      "bytes": 93164
+     },
+     {
+      "id": "c29-1",
+      "reason": "countCap",
+      "bytes": 35728
      }
     ],
-    "remaining_items": 16,
-    "remaining_bytes": 4748451,
+    "remaining_items": 21,
+    "remaining_bytes": 5251204,
     "over_budget_with_pinned_only": false
    }
   },
@@ -11835,24 +10774,9 @@
       "bytes": 103231
      },
      {
-      "id": "c827-18",
-      "reason": "countCap",
-      "bytes": 193009
-     },
-     {
-      "id": "c81-17",
-      "reason": "countCap",
-      "bytes": 66680
-     },
-     {
       "id": "c693-19",
       "reason": "countCap",
       "bytes": 37908
-     },
-     {
-      "id": "c634-6",
-      "reason": "countCap",
-      "bytes": 147045
      },
      {
       "id": "c664-27",
@@ -11868,11 +10792,6 @@
       "id": "c717-12",
       "reason": "countCap",
       "bytes": 29097
-     },
-     {
-      "id": "c521-8",
-      "reason": "countCap",
-      "bytes": 169788
      },
      {
       "id": "c753-22",
@@ -11900,21 +10819,6 @@
       "bytes": 10566
      },
      {
-      "id": "c564-23",
-      "reason": "countCap",
-      "bytes": 110127
-     },
-     {
-      "id": "c241-14",
-      "reason": "countCap",
-      "bytes": 107304
-     },
-     {
-      "id": "c384-16",
-      "reason": "countCap",
-      "bytes": 37409
-     },
-     {
       "id": "c753-32",
       "reason": "countCap",
       "bytes": 126343
@@ -11925,13 +10829,38 @@
       "bytes": 162534
      },
      {
-      "id": "c873-21",
+      "id": "c155-33",
       "reason": "countCap",
-      "bytes": 102800
+      "bytes": 185939
+     },
+     {
+      "id": "c329-10",
+      "reason": "countCap",
+      "bytes": 71751
+     },
+     {
+      "id": "c725-2",
+      "reason": "countCap",
+      "bytes": 197008
+     },
+     {
+      "id": "c804-4",
+      "reason": "countCap",
+      "bytes": 7557
+     },
+     {
+      "id": "c987-9",
+      "reason": "countCap",
+      "bytes": 113029
+     },
+     {
+      "id": "c212-24",
+      "reason": "countCap",
+      "bytes": 42771
      }
     ],
-    "remaining_items": 13,
-    "remaining_bytes": 1094075,
+    "remaining_items": 15,
+    "remaining_bytes": 1410182,
     "over_budget_with_pinned_only": false
    }
   },
@@ -12432,26 +11361,6 @@
    "expected": {
     "retirements": [
      {
-      "id": "c945-26",
-      "reason": "countCap",
-      "bytes": 69833
-     },
-     {
-      "id": "c123-14",
-      "reason": "countCap",
-      "bytes": 158625
-     },
-     {
-      "id": "c154-1",
-      "reason": "countCap",
-      "bytes": 143076
-     },
-     {
-      "id": "c213-25",
-      "reason": "countCap",
-      "bytes": 190608
-     },
-     {
       "id": "c262-0",
       "reason": "countCap",
       "bytes": 29064
@@ -12465,11 +11374,6 @@
       "id": "c550-23",
       "reason": "countCap",
       "bytes": 38792
-     },
-     {
-      "id": "c276-33",
-      "reason": "countCap",
-      "bytes": 135355
      },
      {
       "id": "c128-35",
@@ -12487,24 +11391,44 @@
       "bytes": 32902
      },
      {
-      "id": "c885-21",
-      "reason": "countCap",
-      "bytes": 155102
-     },
-     {
-      "id": "c188-29",
-      "reason": "countCap",
-      "bytes": 113645
-     },
-     {
       "id": "c385-7",
       "reason": "countCap",
       "bytes": 103977
      },
      {
+      "id": "c342-3",
+      "reason": "countCap",
+      "bytes": 139910
+     },
+     {
+      "id": "c304-15",
+      "reason": "countCap",
+      "bytes": 45337
+     },
+     {
+      "id": "c387-4",
+      "reason": "countCap",
+      "bytes": 64012
+     },
+     {
+      "id": "c108-22",
+      "reason": "countCap",
+      "bytes": 95345
+     },
+     {
+      "id": "c555-32",
+      "reason": "countCap",
+      "bytes": 85143
+     },
+     {
       "id": "c511-30",
-      "reason": "softLimitBackedUp",
+      "reason": "countCap",
       "bytes": 2893092
+     },
+     {
+      "id": "c203-6",
+      "reason": "countCap",
+      "bytes": 149005
      },
      {
       "id": "c432-2",
@@ -12512,34 +11436,9 @@
       "bytes": 160290
      },
      {
-      "id": "c203-6",
-      "reason": "hardLimitBackedUp",
-      "bytes": 149005
-     },
-     {
       "id": "c741-11",
       "reason": "hardLimitBackedUp",
       "bytes": 142470
-     },
-     {
-      "id": "c342-3",
-      "reason": "hardLimitBackedUp",
-      "bytes": 139910
-     },
-     {
-      "id": "c108-22",
-      "reason": "hardLimitBackedUp",
-      "bytes": 95345
-     },
-     {
-      "id": "c555-32",
-      "reason": "hardLimitBackedUp",
-      "bytes": 85143
-     },
-     {
-      "id": "c387-4",
-      "reason": "hardLimitBackedUp",
-      "bytes": 64012
      },
      {
       "id": "c415-20",
@@ -12550,50 +11449,10 @@
       "id": "c797-16",
       "reason": "hardLimitBackedUp",
       "bytes": 48581
-     },
-     {
-      "id": "c304-15",
-      "reason": "hardLimitBackedUp",
-      "bytes": 45337
-     },
-     {
-      "id": "c236-9",
-      "reason": "hardLimitUnsynced",
-      "bytes": 63793
-     },
-     {
-      "id": "c423-31",
-      "reason": "hardLimitUnsynced",
-      "bytes": 131901
-     },
-     {
-      "id": "c300-8",
-      "reason": "hardLimitUnsynced",
-      "bytes": 145562
-     },
-     {
-      "id": "c502-34",
-      "reason": "hardLimitUnsynced",
-      "bytes": 48203
-     },
-     {
-      "id": "c859-18",
-      "reason": "hardLimitUnsynced",
-      "bytes": 74261
-     },
-     {
-      "id": "c515-13",
-      "reason": "hardLimitUnsynced",
-      "bytes": 82632
-     },
-     {
-      "id": "c305-27",
-      "reason": "hardLimitUnsynced",
-      "bytes": 4498705
      }
     ],
-    "remaining_items": 4,
-    "remaining_bytes": 371574,
+    "remaining_items": 18,
+    "remaining_bytes": 6382875,
     "over_budget_with_pinned_only": false
    }
   },
@@ -12644,13 +11503,13 @@
    "expected": {
     "retirements": [
      {
-      "id": "c226-0",
+      "id": "c998-2",
       "reason": "countCap",
-      "bytes": 147154
+      "bytes": 43547
      }
     ],
     "remaining_items": 4,
-    "remaining_bytes": 399778,
+    "remaining_bytes": 503385,
     "over_budget_with_pinned_only": false
    }
   },
@@ -13132,19 +11991,9 @@
    "expected": {
     "retirements": [
      {
-      "id": "c397-8",
-      "reason": "countCap",
-      "bytes": 99842
-     },
-     {
       "id": "c142-11",
       "reason": "countCap",
       "bytes": 134057
-     },
-     {
-      "id": "c161-15",
-      "reason": "countCap",
-      "bytes": 120480
      },
      {
       "id": "c546-6",
@@ -13152,18 +12001,23 @@
       "bytes": 3285
      },
      {
-      "id": "c322-14",
+      "id": "c40-0",
       "reason": "countCap",
-      "bytes": 120091
+      "bytes": 113613
+     },
+     {
+      "id": "c210-2",
+      "reason": "countCap",
+      "bytes": 95581
      },
      {
       "id": "c246-9",
-      "reason": "softLimitBackedUp",
+      "reason": "countCap",
       "bytes": 1259268
      }
     ],
-    "remaining_items": 12,
-    "remaining_bytes": 7104380,
+    "remaining_items": 13,
+    "remaining_bytes": 7235599,
     "over_budget_with_pinned_only": false
    }
   },
@@ -13420,30 +12274,10 @@
       "id": "c29-6",
       "reason": "hardLimitBackedUp",
       "bytes": 67486
-     },
-     {
-      "id": "c828-11",
-      "reason": "hardLimitUnsynced",
-      "bytes": 36939
-     },
-     {
-      "id": "c101-3",
-      "reason": "hardLimitUnsynced",
-      "bytes": 88571
-     },
-     {
-      "id": "c140-12",
-      "reason": "hardLimitUnsynced",
-      "bytes": 2124869
-     },
-     {
-      "id": "c308-9",
-      "reason": "hardLimitUnsynced",
-      "bytes": 4964283
      }
     ],
-    "remaining_items": 0,
-    "remaining_bytes": 0,
+    "remaining_items": 4,
+    "remaining_bytes": 7214662,
     "over_budget_with_pinned_only": false
    }
   },
@@ -13641,16 +12475,6 @@
    "expected": {
     "retirements": [
      {
-      "id": "c939-14",
-      "reason": "countCap",
-      "bytes": 191560
-     },
-     {
-      "id": "c973-9",
-      "reason": "countCap",
-      "bytes": 122050
-     },
-     {
       "id": "c925-25",
       "reason": "countCap",
       "bytes": 117150
@@ -13666,13 +12490,28 @@
       "bytes": 111578
      },
      {
+      "id": "c333-12",
+      "reason": "countCap",
+      "bytes": 53276
+     },
+     {
+      "id": "c921-13",
+      "reason": "countCap",
+      "bytes": 89193
+     },
+     {
       "id": "c802-23",
       "reason": "hardLimitBackedUp",
       "bytes": 179229
+     },
+     {
+      "id": "c883-10",
+      "reason": "hardLimitBackedUp",
+      "bytes": 148818
      }
     ],
-    "remaining_items": 20,
-    "remaining_bytes": 5257068,
+    "remaining_items": 19,
+    "remaining_bytes": 5279391,
     "over_budget_with_pinned_only": false
    }
   },
@@ -13816,20 +12655,10 @@
       "id": "c622-7",
       "reason": "hardLimitBackedUp",
       "bytes": 43136
-     },
-     {
-      "id": "c264-9",
-      "reason": "hardLimitUnsynced",
-      "bytes": 75251
-     },
-     {
-      "id": "c893-14",
-      "reason": "hardLimitUnsynced",
-      "bytes": 1835492
      }
     ],
-    "remaining_items": 8,
-    "remaining_bytes": 821867,
+    "remaining_items": 10,
+    "remaining_bytes": 2732610,
     "over_budget_with_pinned_only": false
    }
   },
@@ -14073,15 +12902,10 @@
       "id": "c915-11",
       "reason": "hardLimitBackedUp",
       "bytes": 26351
-     },
-     {
-      "id": "c643-3",
-      "reason": "hardLimitUnsynced",
-      "bytes": 94931
      }
     ],
-    "remaining_items": 7,
-    "remaining_bytes": 5702338,
+    "remaining_items": 8,
+    "remaining_bytes": 5797269,
     "over_budget_with_pinned_only": false
    }
   },
@@ -14343,28 +13167,28 @@
    "expected": {
     "retirements": [
      {
-      "id": "c263-11",
-      "reason": "countCap",
-      "bytes": 181170
-     },
-     {
       "id": "c55-7",
       "reason": "countCap",
       "bytes": 34952
      },
      {
-      "id": "c672-16",
+      "id": "c406-13",
       "reason": "countCap",
-      "bytes": 32178
+      "bytes": 57548
      },
      {
-      "id": "c86-10",
+      "id": "c150-12",
       "reason": "countCap",
-      "bytes": 11724
+      "bytes": 194356
+     },
+     {
+      "id": "c299-15",
+      "reason": "countCap",
+      "bytes": 45361
      }
     ],
     "remaining_items": 18,
-    "remaining_bytes": 2125495,
+    "remaining_bytes": 2053302,
     "over_budget_with_pinned_only": false
    }
   },
@@ -14730,11 +13554,6 @@
    "expected": {
     "retirements": [
      {
-      "id": "c590-3",
-      "reason": "countCap",
-      "bytes": 52416
-     },
-     {
       "id": "c356-12",
       "reason": "countCap",
       "bytes": 159933
@@ -14745,28 +13564,33 @@
       "bytes": 161433
      },
      {
-      "id": "c965-8",
-      "reason": "countCap",
-      "bytes": 12128
-     },
-     {
       "id": "c516-7",
       "reason": "countCap",
       "bytes": 109211
      },
      {
-      "id": "c79-0",
-      "reason": "countCap",
-      "bytes": 24177
-     },
-     {
       "id": "c57-9",
       "reason": "countCap",
       "bytes": 50323
+     },
+     {
+      "id": "c94-11",
+      "reason": "countCap",
+      "bytes": 87198
+     },
+     {
+      "id": "c868-14",
+      "reason": "countCap",
+      "bytes": 196747
+     },
+     {
+      "id": "c734-1",
+      "reason": "countCap",
+      "bytes": 39151
      }
     ],
     "remaining_items": 8,
-    "remaining_bytes": 814569,
+    "remaining_bytes": 580194,
     "over_budget_with_pinned_only": false
    }
   },
@@ -14971,11 +13795,6 @@
    "expected": {
     "retirements": [
      {
-      "id": "c392-1",
-      "reason": "countCap",
-      "bytes": 36514
-     },
-     {
       "id": "c715-0",
       "reason": "countCap",
       "bytes": 89578
@@ -14986,11 +13805,6 @@
       "bytes": 9938
      },
      {
-      "id": "c794-2",
-      "reason": "countCap",
-      "bytes": 43575
-     },
-     {
       "id": "c735-24",
       "reason": "countCap",
       "bytes": 89991
@@ -14999,11 +13813,6 @@
       "id": "c291-23",
       "reason": "countCap",
       "bytes": 34526
-     },
-     {
-      "id": "c606-3",
-      "reason": "countCap",
-      "bytes": 167773
      },
      {
       "id": "c496-8",
@@ -15026,11 +13835,6 @@
       "bytes": 71050
      },
      {
-      "id": "c124-4",
-      "reason": "countCap",
-      "bytes": 1731135
-     },
-     {
       "id": "c217-21",
       "reason": "countCap",
       "bytes": 27036
@@ -15039,16 +13843,6 @@
       "id": "c874-16",
       "reason": "countCap",
       "bytes": 140002
-     },
-     {
-      "id": "c205-20",
-      "reason": "countCap",
-      "bytes": 161490
-     },
-     {
-      "id": "c857-22",
-      "reason": "countCap",
-      "bytes": 46760
      },
      {
       "id": "c322-10",
@@ -15062,17 +13856,27 @@
      },
      {
       "id": "c250-11",
-      "reason": "softLimitBackedUp",
+      "reason": "countCap",
       "bytes": 4788765
      },
      {
       "id": "c983-15",
-      "reason": "softLimitBackedUp",
+      "reason": "countCap",
       "bytes": 3577553
+     },
+     {
+      "id": "c149-13",
+      "reason": "countCap",
+      "bytes": 62328
+     },
+     {
+      "id": "c373-7",
+      "reason": "countCap",
+      "bytes": 183029
      }
     ],
-    "remaining_items": 7,
-    "remaining_bytes": 913088,
+    "remaining_items": 11,
+    "remaining_bytes": 2854978,
     "over_budget_with_pinned_only": false
    }
   },
@@ -15417,26 +14221,11 @@
       "id": "c216-0",
       "reason": "hardLimitBackedUp",
       "bytes": 28878
-     },
-     {
-      "id": "c747-4",
-      "reason": "hardLimitUnsynced",
-      "bytes": 181161
-     },
-     {
-      "id": "c610-3",
-      "reason": "hardLimitUnsynced",
-      "bytes": 3040186
-     },
-     {
-      "id": "c110-11",
-      "reason": "hardLimitUnsynced",
-      "bytes": 176390
      }
     ],
-    "remaining_items": 5,
-    "remaining_bytes": 10171302,
-    "over_budget_with_pinned_only": true
+    "remaining_items": 8,
+    "remaining_bytes": 13569039,
+    "over_budget_with_pinned_only": false
    }
   },
   {
@@ -15645,24 +14434,9 @@
       "bytes": 63731
      },
      {
-      "id": "c520-5",
-      "reason": "countCap",
-      "bytes": 73268
-     },
-     {
-      "id": "c689-25",
-      "reason": "countCap",
-      "bytes": 19100
-     },
-     {
       "id": "c141-6",
       "reason": "countCap",
       "bytes": 4903007
-     },
-     {
-      "id": "c468-12",
-      "reason": "countCap",
-      "bytes": 103405
      },
      {
       "id": "c656-17",
@@ -15673,11 +14447,6 @@
       "id": "c462-2",
       "reason": "countCap",
       "bytes": 169255
-     },
-     {
-      "id": "c801-26",
-      "reason": "countCap",
-      "bytes": 168199
      },
      {
       "id": "c800-0",
@@ -15700,11 +14469,6 @@
       "bytes": 150939
      },
      {
-      "id": "c887-1",
-      "reason": "countCap",
-      "bytes": 164301
-     },
-     {
       "id": "c421-14",
       "reason": "countCap",
       "bytes": 182518
@@ -15720,11 +14484,6 @@
       "bytes": 95261
      },
      {
-      "id": "c204-21",
-      "reason": "countCap",
-      "bytes": 186339
-     },
-     {
       "id": "c822-3",
       "reason": "countCap",
       "bytes": 19435
@@ -15733,10 +14492,20 @@
       "id": "c322-20",
       "reason": "countCap",
       "bytes": 61997
+     },
+     {
+      "id": "c365-7",
+      "reason": "countCap",
+      "bytes": 172088
+     },
+     {
+      "id": "c159-4",
+      "reason": "countCap",
+      "bytes": 110520
      }
     ],
-    "remaining_items": 8,
-    "remaining_bytes": 967929,
+    "remaining_items": 12,
+    "remaining_bytes": 1399933,
     "over_budget_with_pinned_only": false
    }
   },
@@ -16018,11 +14787,6 @@
    "expected": {
     "retirements": [
      {
-      "id": "c177-34",
-      "reason": "countCap",
-      "bytes": 123472
-     },
-     {
       "id": "c898-22",
       "reason": "countCap",
       "bytes": 149772
@@ -16031,11 +14795,6 @@
       "id": "c223-29",
       "reason": "countCap",
       "bytes": 152730
-     },
-     {
-      "id": "c811-20",
-      "reason": "countCap",
-      "bytes": 36498
      },
      {
       "id": "c253-33",
@@ -16058,29 +14817,9 @@
       "bytes": 125581
      },
      {
-      "id": "c92-32",
-      "reason": "countCap",
-      "bytes": 25313
-     },
-     {
-      "id": "c896-3",
-      "reason": "countCap",
-      "bytes": 132746
-     },
-     {
-      "id": "c510-16",
-      "reason": "countCap",
-      "bytes": 108630
-     },
-     {
       "id": "c21-7",
       "reason": "countCap",
       "bytes": 3542500
-     },
-     {
-      "id": "c806-10",
-      "reason": "countCap",
-      "bytes": 154416
      },
      {
       "id": "c655-27",
@@ -16093,11 +14832,6 @@
       "bytes": 52027
      },
      {
-      "id": "c653-5",
-      "reason": "countCap",
-      "bytes": 59633
-     },
-     {
       "id": "c174-17",
       "reason": "countCap",
       "bytes": 11908
@@ -16108,34 +14842,9 @@
       "bytes": 135534
      },
      {
-      "id": "c384-23",
-      "reason": "countCap",
-      "bytes": 73470
-     },
-     {
-      "id": "c701-21",
-      "reason": "countCap",
-      "bytes": 83134
-     },
-     {
-      "id": "c725-8",
-      "reason": "countCap",
-      "bytes": 51156
-     },
-     {
       "id": "c927-28",
       "reason": "countCap",
       "bytes": 10513
-     },
-     {
-      "id": "c38-12",
-      "reason": "countCap",
-      "bytes": 131898
-     },
-     {
-      "id": "c457-6",
-      "reason": "countCap",
-      "bytes": 182014
      },
      {
       "id": "c367-24",
@@ -16143,33 +14852,23 @@
       "bytes": 24507
      },
      {
-      "id": "c528-26",
-      "reason": "countCap",
-      "bytes": 138829
-     },
-     {
-      "id": "c94-35",
-      "reason": "countCap",
-      "bytes": 180588
-     },
-     {
-      "id": "c194-30",
-      "reason": "countCap",
-      "bytes": 875
-     },
-     {
       "id": "c77-18",
       "reason": "countCap",
       "bytes": 103450
      },
      {
-      "id": "c75-13",
+      "id": "c660-9",
       "reason": "countCap",
-      "bytes": 153865
+      "bytes": 177478
+     },
+     {
+      "id": "c246-1",
+      "reason": "countCap",
+      "bytes": 38894
      }
     ],
-    "remaining_items": 8,
-    "remaining_bytes": 899237,
+    "remaining_items": 22,
+    "remaining_bytes": 2319402,
     "over_budget_with_pinned_only": false
    }
   },
@@ -16543,34 +15242,9 @@
    "expected": {
     "retirements": [
      {
-      "id": "c237-15",
-      "reason": "countCap",
-      "bytes": 165070
-     },
-     {
-      "id": "c684-1",
-      "reason": "countCap",
-      "bytes": 43474
-     },
-     {
       "id": "c215-13",
       "reason": "countCap",
       "bytes": 137055
-     },
-     {
-      "id": "c962-18",
-      "reason": "countCap",
-      "bytes": 1294390
-     },
-     {
-      "id": "c562-7",
-      "reason": "countCap",
-      "bytes": 3468001
-     },
-     {
-      "id": "c741-12",
-      "reason": "countCap",
-      "bytes": 119779
      },
      {
       "id": "c155-5",
@@ -16578,19 +15252,9 @@
       "bytes": 141053
      },
      {
-      "id": "c925-11",
-      "reason": "countCap",
-      "bytes": 107303
-     },
-     {
       "id": "c361-6",
       "reason": "countCap",
       "bytes": 149013
-     },
-     {
-      "id": "c436-20",
-      "reason": "countCap",
-      "bytes": 165441
      },
      {
       "id": "c426-2",
@@ -16613,28 +15277,43 @@
       "bytes": 150570
      },
      {
+      "id": "c717-21",
+      "reason": "countCap",
+      "bytes": 74863
+     },
+     {
+      "id": "c443-0",
+      "reason": "countCap",
+      "bytes": 155245
+     },
+     {
+      "id": "c664-8",
+      "reason": "countCap",
+      "bytes": 145733
+     },
+     {
+      "id": "c611-25",
+      "reason": "countCap",
+      "bytes": 130061
+     },
+     {
       "id": "c645-16",
-      "reason": "softLimitBackedUp",
+      "reason": "countCap",
       "bytes": 2436696
      },
      {
       "id": "c269-23",
-      "reason": "hardLimitBackedUp",
+      "reason": "countCap",
       "bytes": 197649
      },
      {
       "id": "c273-14",
-      "reason": "hardLimitBackedUp",
+      "reason": "countCap",
       "bytes": 189481
-     },
-     {
-      "id": "c443-0",
-      "reason": "hardLimitBackedUp",
-      "bytes": 155245
      }
     ],
-    "remaining_items": 17,
-    "remaining_bytes": 1968970,
+    "remaining_items": 21,
+    "remaining_bytes": 6981771,
     "over_budget_with_pinned_only": false
    }
   },
@@ -16925,49 +15604,14 @@
    "expected": {
     "retirements": [
      {
-      "id": "c191-21",
-      "reason": "countCap",
-      "bytes": 71026
-     },
-     {
-      "id": "c677-16",
-      "reason": "countCap",
-      "bytes": 178546
-     },
-     {
-      "id": "c73-2",
-      "reason": "countCap",
-      "bytes": 57056
-     },
-     {
       "id": "c422-8",
       "reason": "countCap",
       "bytes": 75770
      },
      {
-      "id": "c568-31",
-      "reason": "countCap",
-      "bytes": 180513
-     },
-     {
       "id": "c669-20",
       "reason": "countCap",
       "bytes": 189805
-     },
-     {
-      "id": "c803-4",
-      "reason": "countCap",
-      "bytes": 99215
-     },
-     {
-      "id": "c994-30",
-      "reason": "countCap",
-      "bytes": 7898
-     },
-     {
-      "id": "c592-26",
-      "reason": "countCap",
-      "bytes": 47057
      },
      {
       "id": "c606-9",
@@ -16990,19 +15634,9 @@
       "bytes": 55632
      },
      {
-      "id": "c661-13",
-      "reason": "countCap",
-      "bytes": 113053
-     },
-     {
       "id": "c175-6",
       "reason": "countCap",
       "bytes": 22986
-     },
-     {
-      "id": "c135-12",
-      "reason": "countCap",
-      "bytes": 67456
      },
      {
       "id": "c54-3",
@@ -17010,63 +15644,38 @@
       "bytes": 34521
      },
      {
-      "id": "c890-15",
-      "reason": "hardLimitBackedUp",
-      "bytes": 190116
-     },
-     {
-      "id": "c787-17",
-      "reason": "hardLimitBackedUp",
-      "bytes": 132530
-     },
-     {
-      "id": "c681-27",
-      "reason": "hardLimitBackedUp",
-      "bytes": 98281
-     },
-     {
       "id": "c374-29",
-      "reason": "hardLimitBackedUp",
+      "reason": "countCap",
       "bytes": 96575
      },
      {
-      "id": "c810-1",
-      "reason": "hardLimitBackedUp",
-      "bytes": 81380
-     },
-     {
       "id": "c410-28",
-      "reason": "hardLimitBackedUp",
+      "reason": "countCap",
       "bytes": 59556
      },
      {
-      "id": "c483-23",
-      "reason": "hardLimitUnsynced",
-      "bytes": 96350
+      "id": "c681-27",
+      "reason": "countCap",
+      "bytes": 98281
      },
      {
-      "id": "c564-22",
-      "reason": "hardLimitUnsynced",
-      "bytes": 44092
+      "id": "c890-15",
+      "reason": "countCap",
+      "bytes": 190116
      },
      {
-      "id": "c391-10",
-      "reason": "hardLimitUnsynced",
-      "bytes": 179847
+      "id": "c810-1",
+      "reason": "countCap",
+      "bytes": 81380
      },
      {
-      "id": "c129-11",
-      "reason": "hardLimitUnsynced",
-      "bytes": 184565
-     },
-     {
-      "id": "c774-18",
-      "reason": "hardLimitUnsynced",
-      "bytes": 2589462
+      "id": "c787-17",
+      "reason": "countCap",
+      "bytes": 132530
      }
     ],
-    "remaining_items": 6,
-    "remaining_bytes": 2347357,
+    "remaining_items": 20,
+    "remaining_bytes": 6263493,
     "over_budget_with_pinned_only": false
    }
   },
@@ -17220,41 +15829,11 @@
       "id": "c110-8",
       "reason": "hardLimitBackedUp",
       "bytes": 37484
-     },
-     {
-      "id": "c58-14",
-      "reason": "hardLimitUnsynced",
-      "bytes": 138006
-     },
-     {
-      "id": "c894-1",
-      "reason": "hardLimitUnsynced",
-      "bytes": 197461
-     },
-     {
-      "id": "c534-5",
-      "reason": "hardLimitUnsynced",
-      "bytes": 80707
-     },
-     {
-      "id": "c303-6",
-      "reason": "hardLimitUnsynced",
-      "bytes": 2523559
-     },
-     {
-      "id": "c117-4",
-      "reason": "hardLimitUnsynced",
-      "bytes": 180438
-     },
-     {
-      "id": "c662-12",
-      "reason": "hardLimitUnsynced",
-      "bytes": 119810
      }
     ],
-    "remaining_items": 2,
-    "remaining_bytes": 4913477,
-    "over_budget_with_pinned_only": true
+    "remaining_items": 8,
+    "remaining_bytes": 8153458,
+    "over_budget_with_pinned_only": false
    }
   },
   {
@@ -17430,39 +16009,34 @@
    "expected": {
     "retirements": [
      {
-      "id": "c351-0",
-      "reason": "countCap",
-      "bytes": 79886
-     },
-     {
       "id": "c924-4",
       "reason": "countCap",
       "bytes": 3742
      },
      {
-      "id": "c793-1",
+      "id": "c101-5",
       "reason": "countCap",
-      "bytes": 93753
+      "bytes": 71045
      },
      {
-      "id": "c211-16",
+      "id": "c597-10",
       "reason": "countCap",
-      "bytes": 65183
+      "bytes": 20696
      },
      {
-      "id": "c482-22",
+      "id": "c128-17",
       "reason": "countCap",
-      "bytes": 64529
-     },
-     {
-      "id": "c374-19",
-      "reason": "countCap",
-      "bytes": 4228128
+      "bytes": 150361
      },
      {
       "id": "c334-11",
-      "reason": "hardLimitBackedUp",
+      "reason": "countCap",
       "bytes": 179172
+     },
+     {
+      "id": "c68-18",
+      "reason": "countCap",
+      "bytes": 106870
      },
      {
       "id": "c355-2",
@@ -17470,18 +16044,23 @@
       "bytes": 166343
      },
      {
-      "id": "c128-17",
-      "reason": "hardLimitBackedUp",
-      "bytes": 150361
-     },
-     {
       "id": "c976-14",
       "reason": "hardLimitBackedUp",
       "bytes": 141274
+     },
+     {
+      "id": "c46-20",
+      "reason": "hardLimitBackedUp",
+      "bytes": 34929
+     },
+     {
+      "id": "c160-13",
+      "reason": "hardLimitBackedUp",
+      "bytes": 13224
      }
     ],
     "remaining_items": 13,
-    "remaining_bytes": 5366898,
+    "remaining_bytes": 9651613,
     "over_budget_with_pinned_only": false
    }
   },
@@ -17715,11 +16294,6 @@
    "expected": {
     "retirements": [
      {
-      "id": "c413-13",
-      "reason": "countCap",
-      "bytes": 124013
-     },
-     {
       "id": "c641-5",
       "reason": "countCap",
       "bytes": 178971
@@ -17730,23 +16304,28 @@
       "bytes": 26834
      },
      {
-      "id": "c696-23",
-      "reason": "countCap",
-      "bytes": 173131
-     },
-     {
       "id": "c627-9",
       "reason": "countCap",
       "bytes": 1874690
      },
      {
       "id": "c583-8",
-      "reason": "softLimitBackedUp",
+      "reason": "countCap",
       "bytes": 3092862
+     },
+     {
+      "id": "c285-12",
+      "reason": "countCap",
+      "bytes": 95477
+     },
+     {
+      "id": "c578-21",
+      "reason": "hardLimitBackedUp",
+      "bytes": 198136
      }
     ],
     "remaining_items": 19,
-    "remaining_bytes": 1734462,
+    "remaining_bytes": 1737993,
     "over_budget_with_pinned_only": false
    }
   },
@@ -18135,36 +16714,6 @@
    "expected": {
     "retirements": [
      {
-      "id": "c877-4",
-      "reason": "countCap",
-      "bytes": 28184
-     },
-     {
-      "id": "c368-10",
-      "reason": "countCap",
-      "bytes": 72602
-     },
-     {
-      "id": "c616-12",
-      "reason": "countCap",
-      "bytes": 160003
-     },
-     {
-      "id": "c148-5",
-      "reason": "countCap",
-      "bytes": 4773368
-     },
-     {
-      "id": "c384-19",
-      "reason": "countCap",
-      "bytes": 128634
-     },
-     {
-      "id": "c150-26",
-      "reason": "countCap",
-      "bytes": 4070588
-     },
-     {
       "id": "c79-11",
       "reason": "countCap",
       "bytes": 168738
@@ -18178,11 +16727,6 @@
       "id": "c81-21",
       "reason": "countCap",
       "bytes": 1026194
-     },
-     {
-      "id": "c872-16",
-      "reason": "countCap",
-      "bytes": 56238
      },
      {
       "id": "c18-9",
@@ -18205,18 +16749,48 @@
       "bytes": 194041
      },
      {
-      "id": "c670-3",
-      "reason": "softLimitBackedUp",
-      "bytes": 4360461
+      "id": "c943-0",
+      "reason": "countCap",
+      "bytes": 96048
      },
      {
       "id": "c425-7",
-      "reason": "softLimitBackedUp",
+      "reason": "countCap",
       "bytes": 2711837
+     },
+     {
+      "id": "c449-18",
+      "reason": "countCap",
+      "bytes": 70983
+     },
+     {
+      "id": "c670-3",
+      "reason": "countCap",
+      "bytes": 4360461
+     },
+     {
+      "id": "c766-8",
+      "reason": "countCap",
+      "bytes": 183917
+     },
+     {
+      "id": "c184-25",
+      "reason": "countCap",
+      "bytes": 110957
+     },
+     {
+      "id": "c785-24",
+      "reason": "countCap",
+      "bytes": 31227
+     },
+     {
+      "id": "c723-1",
+      "reason": "hardLimitBackedUp",
+      "bytes": 108377
      }
     ],
-    "remaining_items": 15,
-    "remaining_bytes": 5164122,
+    "remaining_items": 16,
+    "remaining_bytes": 13852230,
     "over_budget_with_pinned_only": false
    }
   },
@@ -18462,24 +17036,9 @@
    "expected": {
     "retirements": [
      {
-      "id": "c632-5",
-      "reason": "countCap",
-      "bytes": 114542
-     },
-     {
-      "id": "c89-7",
-      "reason": "countCap",
-      "bytes": 138169
-     },
-     {
       "id": "c406-11",
       "reason": "countCap",
       "bytes": 172124
-     },
-     {
-      "id": "c61-1",
-      "reason": "countCap",
-      "bytes": 24268
      },
      {
       "id": "c288-4",
@@ -18487,43 +17046,28 @@
       "bytes": 2987977
      },
      {
-      "id": "c122-6",
-      "reason": "countCap",
-      "bytes": 25871
-     },
-     {
-      "id": "c508-16",
-      "reason": "countCap",
-      "bytes": 132556
-     },
-     {
-      "id": "c703-20",
-      "reason": "countCap",
-      "bytes": 36156
-     },
-     {
-      "id": "c513-8",
-      "reason": "countCap",
-      "bytes": 1881294
-     },
-     {
-      "id": "c802-19",
-      "reason": "countCap",
-      "bytes": 105056
-     },
-     {
       "id": "c854-2",
       "reason": "countCap",
       "bytes": 182997
      },
      {
-      "id": "c33-12",
+      "id": "c615-15",
       "reason": "countCap",
-      "bytes": 180923
+      "bytes": 186650
+     },
+     {
+      "id": "c117-3",
+      "reason": "countCap",
+      "bytes": 125310
+     },
+     {
+      "id": "c851-9",
+      "reason": "countCap",
+      "bytes": 197477
      }
     ],
-    "remaining_items": 9,
-    "remaining_bytes": 939472,
+    "remaining_items": 15,
+    "remaining_bytes": 3068870,
     "over_budget_with_pinned_only": false
    }
   },
@@ -18670,43 +17214,13 @@
       "bytes": 27652
      },
      {
-      "id": "c753-1",
-      "reason": "countCap",
-      "bytes": 82185
-     },
-     {
       "id": "c275-9",
       "reason": "countCap",
       "bytes": 26660
-     },
-     {
-      "id": "c309-8",
-      "reason": "countCap",
-      "bytes": 22073
-     },
-     {
-      "id": "c396-13",
-      "reason": "countCap",
-      "bytes": 1919314
-     },
-     {
-      "id": "c44-10",
-      "reason": "countCap",
-      "bytes": 2336
-     },
-     {
-      "id": "c78-11",
-      "reason": "countCap",
-      "bytes": 101988
-     },
-     {
-      "id": "c51-7",
-      "reason": "countCap",
-      "bytes": 55666
      }
     ],
-    "remaining_items": 5,
-    "remaining_bytes": 1600184,
+    "remaining_items": 11,
+    "remaining_bytes": 3783746,
     "over_budget_with_pinned_only": false
    }
   },
@@ -18959,86 +17473,11 @@
       "id": "c542-1",
       "reason": "hardLimitBackedUp",
       "bytes": 24269
-     },
-     {
-      "id": "c756-7",
-      "reason": "hardLimitUnsynced",
-      "bytes": 12333
-     },
-     {
-      "id": "c165-20",
-      "reason": "hardLimitUnsynced",
-      "bytes": 31165
-     },
-     {
-      "id": "c577-15",
-      "reason": "hardLimitUnsynced",
-      "bytes": 125778
-     },
-     {
-      "id": "c40-19",
-      "reason": "hardLimitUnsynced",
-      "bytes": 4702162
-     },
-     {
-      "id": "c426-26",
-      "reason": "hardLimitUnsynced",
-      "bytes": 37298
-     },
-     {
-      "id": "c90-17",
-      "reason": "hardLimitUnsynced",
-      "bytes": 48466
-     },
-     {
-      "id": "c514-25",
-      "reason": "hardLimitUnsynced",
-      "bytes": 3088778
-     },
-     {
-      "id": "c442-21",
-      "reason": "hardLimitUnsynced",
-      "bytes": 174947
-     },
-     {
-      "id": "c969-23",
-      "reason": "hardLimitUnsynced",
-      "bytes": 29394
-     },
-     {
-      "id": "c303-10",
-      "reason": "hardLimitUnsynced",
-      "bytes": 44379
-     },
-     {
-      "id": "c189-13",
-      "reason": "hardLimitUnsynced",
-      "bytes": 15059
-     },
-     {
-      "id": "c729-14",
-      "reason": "hardLimitUnsynced",
-      "bytes": 53407
-     },
-     {
-      "id": "c913-3",
-      "reason": "hardLimitUnsynced",
-      "bytes": 94041
-     },
-     {
-      "id": "c682-2",
-      "reason": "hardLimitUnsynced",
-      "bytes": 23497
-     },
-     {
-      "id": "c183-22",
-      "reason": "hardLimitUnsynced",
-      "bytes": 63776
      }
     ],
-    "remaining_items": 2,
-    "remaining_bytes": 4640373,
-    "over_budget_with_pinned_only": true
+    "remaining_items": 17,
+    "remaining_bytes": 13184853,
+    "over_budget_with_pinned_only": false
    }
   },
   {
@@ -19307,34 +17746,9 @@
    "expected": {
     "retirements": [
      {
-      "id": "c970-2",
-      "reason": "countCap",
-      "bytes": 85138
-     },
-     {
       "id": "c908-0",
       "reason": "countCap",
       "bytes": 3329776
-     },
-     {
-      "id": "c211-1",
-      "reason": "countCap",
-      "bytes": 11118
-     },
-     {
-      "id": "c350-14",
-      "reason": "countCap",
-      "bytes": 112329
-     },
-     {
-      "id": "c494-28",
-      "reason": "countCap",
-      "bytes": 187368
-     },
-     {
-      "id": "c295-20",
-      "reason": "countCap",
-      "bytes": 55956
      },
      {
       "id": "c71-26",
@@ -19347,58 +17761,33 @@
       "bytes": 90795
      },
      {
-      "id": "c42-32",
-      "reason": "countCap",
-      "bytes": 192186
-     },
-     {
-      "id": "c836-22",
-      "reason": "countCap",
-      "bytes": 116856
-     },
-     {
-      "id": "c166-25",
-      "reason": "countCap",
-      "bytes": 129126
-     },
-     {
-      "id": "c636-3",
-      "reason": "countCap",
-      "bytes": 22503
-     },
-     {
       "id": "c349-31",
       "reason": "countCap",
       "bytes": 26814
      },
      {
-      "id": "c947-13",
-      "reason": "countCap",
-      "bytes": 8619
-     },
-     {
-      "id": "c522-18",
-      "reason": "countCap",
-      "bytes": 16897
-     },
-     {
-      "id": "c369-23",
-      "reason": "countCap",
-      "bytes": 125572
-     },
-     {
-      "id": "c963-29",
-      "reason": "countCap",
-      "bytes": 159086
-     },
-     {
       "id": "c75-10",
       "reason": "countCap",
       "bytes": 116008
+     },
+     {
+      "id": "c424-9",
+      "reason": "countCap",
+      "bytes": 194164
+     },
+     {
+      "id": "c932-24",
+      "reason": "countCap",
+      "bytes": 8957
+     },
+     {
+      "id": "c770-5",
+      "reason": "countCap",
+      "bytes": 163867
      }
     ],
-    "remaining_items": 15,
-    "remaining_bytes": 5399938,
+    "remaining_items": 25,
+    "remaining_bytes": 6255704,
     "over_budget_with_pinned_only": false
    }
   },
@@ -19659,29 +18048,9 @@
    "expected": {
     "retirements": [
      {
-      "id": "c680-27",
-      "reason": "countCap",
-      "bytes": 118728
-     },
-     {
-      "id": "c916-33",
-      "reason": "countCap",
-      "bytes": 194820
-     },
-     {
-      "id": "c248-23",
-      "reason": "countCap",
-      "bytes": 192698
-     },
-     {
       "id": "c870-17",
       "reason": "countCap",
       "bytes": 73559
-     },
-     {
-      "id": "c847-15",
-      "reason": "countCap",
-      "bytes": 26803
      },
      {
       "id": "c922-12",
@@ -19689,18 +18058,33 @@
       "bytes": 42887
      },
      {
-      "id": "c636-1",
+      "id": "c18-3",
       "reason": "countCap",
-      "bytes": 125141
+      "bytes": 149682
+     },
+     {
+      "id": "c500-9",
+      "reason": "countCap",
+      "bytes": 156934
+     },
+     {
+      "id": "c397-22",
+      "reason": "countCap",
+      "bytes": 96284
+     },
+     {
+      "id": "c123-2",
+      "reason": "countCap",
+      "bytes": 193194
      },
      {
       "id": "c65-29",
-      "reason": "softLimitBackedUp",
+      "reason": "countCap",
       "bytes": 2250167
      }
     ],
-    "remaining_items": 27,
-    "remaining_bytes": 2768456,
+    "remaining_items": 28,
+    "remaining_bytes": 2830552,
     "over_budget_with_pinned_only": false
    }
   },
@@ -19870,11 +18254,6 @@
    "expected": {
     "retirements": [
      {
-      "id": "c154-0",
-      "reason": "countCap",
-      "bytes": 109031
-     },
-     {
       "id": "c409-4",
       "reason": "countCap",
       "bytes": 107657
@@ -19890,34 +18269,9 @@
       "bytes": 44693
      },
      {
-      "id": "c652-19",
-      "reason": "countCap",
-      "bytes": 99699
-     },
-     {
       "id": "c605-1",
       "reason": "countCap",
       "bytes": 149060
-     },
-     {
-      "id": "c405-17",
-      "reason": "countCap",
-      "bytes": 21447
-     },
-     {
-      "id": "c337-7",
-      "reason": "countCap",
-      "bytes": 1978279
-     },
-     {
-      "id": "c526-6",
-      "reason": "countCap",
-      "bytes": 138902
-     },
-     {
-      "id": "c640-11",
-      "reason": "countCap",
-      "bytes": 160249
      },
      {
       "id": "c761-9",
@@ -19935,13 +18289,18 @@
       "bytes": 80922
      },
      {
-      "id": "c343-2",
+      "id": "c380-10",
       "reason": "countCap",
-      "bytes": 173625
+      "bytes": 101589
+     },
+     {
+      "id": "c575-18",
+      "reason": "countCap",
+      "bytes": 119951
      }
     ],
-    "remaining_items": 8,
-    "remaining_bytes": 3921531,
+    "remaining_items": 13,
+    "remaining_bytes": 6381223,
     "over_budget_with_pinned_only": false
    }
   },
@@ -20201,49 +18560,14 @@
       "bytes": 4653123
      },
      {
-      "id": "c453-3",
-      "reason": "countCap",
-      "bytes": 130994
-     },
-     {
       "id": "c578-23",
       "reason": "countCap",
       "bytes": 1322
      },
      {
-      "id": "c136-18",
-      "reason": "countCap",
-      "bytes": 2112233
-     },
-     {
       "id": "c962-7",
       "reason": "countCap",
       "bytes": 69652
-     },
-     {
-      "id": "c302-6",
-      "reason": "countCap",
-      "bytes": 114350
-     },
-     {
-      "id": "c632-25",
-      "reason": "countCap",
-      "bytes": 29372
-     },
-     {
-      "id": "c667-9",
-      "reason": "countCap",
-      "bytes": 119694
-     },
-     {
-      "id": "c304-0",
-      "reason": "countCap",
-      "bytes": 154876
-     },
-     {
-      "id": "c320-1",
-      "reason": "countCap",
-      "bytes": 69094
      },
      {
       "id": "c65-4",
@@ -20256,24 +18580,9 @@
       "bytes": 162581
      },
      {
-      "id": "c634-17",
-      "reason": "countCap",
-      "bytes": 69534
-     },
-     {
       "id": "c636-10",
       "reason": "countCap",
       "bytes": 98646
-     },
-     {
-      "id": "c241-29",
-      "reason": "countCap",
-      "bytes": 166319
-     },
-     {
-      "id": "c509-13",
-      "reason": "countCap",
-      "bytes": 54189
      },
      {
       "id": "c622-11",
@@ -20281,29 +18590,9 @@
       "bytes": 138308
      },
      {
-      "id": "c767-22",
-      "reason": "countCap",
-      "bytes": 120023
-     },
-     {
-      "id": "c149-15",
-      "reason": "countCap",
-      "bytes": 53483
-     },
-     {
-      "id": "c445-16",
-      "reason": "countCap",
-      "bytes": 190344
-     },
-     {
       "id": "c355-26",
       "reason": "countCap",
       "bytes": 194392
-     },
-     {
-      "id": "c732-30",
-      "reason": "countCap",
-      "bytes": 80557
      },
      {
       "id": "c718-14",
@@ -20319,16 +18608,11 @@
       "id": "c438-27",
       "reason": "countCap",
       "bytes": 152233
-     },
-     {
-      "id": "c504-8",
-      "reason": "hardLimitUnsynced",
-      "bytes": 187282
      }
     ],
-    "remaining_items": 3,
-    "remaining_bytes": 4251491,
-    "over_budget_with_pinned_only": true
+    "remaining_items": 18,
+    "remaining_bytes": 7903835,
+    "over_budget_with_pinned_only": false
    }
   },
   {
@@ -20698,40 +18982,10 @@
       "id": "c123-6",
       "reason": "hardLimitBackedUp",
       "bytes": 8593
-     },
-     {
-      "id": "c569-21",
-      "reason": "hardLimitUnsynced",
-      "bytes": 1298012
-     },
-     {
-      "id": "c877-4",
-      "reason": "hardLimitUnsynced",
-      "bytes": 2708056
-     },
-     {
-      "id": "c508-0",
-      "reason": "hardLimitUnsynced",
-      "bytes": 165834
-     },
-     {
-      "id": "c847-15",
-      "reason": "hardLimitUnsynced",
-      "bytes": 174372
-     },
-     {
-      "id": "c602-3",
-      "reason": "hardLimitUnsynced",
-      "bytes": 67591
-     },
-     {
-      "id": "c563-5",
-      "reason": "hardLimitUnsynced",
-      "bytes": 187275
      }
     ],
-    "remaining_items": 10,
-    "remaining_bytes": 4870538,
+    "remaining_items": 16,
+    "remaining_bytes": 9471678,
     "over_budget_with_pinned_only": false
    }
   },
@@ -20978,19 +19232,9 @@
    "expected": {
     "retirements": [
      {
-      "id": "c380-17",
-      "reason": "countCap",
-      "bytes": 4366573
-     },
-     {
       "id": "c977-1",
       "reason": "countCap",
       "bytes": 68840
-     },
-     {
-      "id": "c508-28",
-      "reason": "countCap",
-      "bytes": 172453
      },
      {
       "id": "c483-15",
@@ -21001,11 +19245,6 @@
       "id": "c340-4",
       "reason": "countCap",
       "bytes": 76928
-     },
-     {
-      "id": "c39-21",
-      "reason": "countCap",
-      "bytes": 2539338
      },
      {
       "id": "c960-20",
@@ -21033,34 +19272,9 @@
       "bytes": 145951
      },
      {
-      "id": "c406-22",
-      "reason": "countCap",
-      "bytes": 104341
-     },
-     {
-      "id": "c999-18",
-      "reason": "countCap",
-      "bytes": 7810
-     },
-     {
-      "id": "c922-29",
-      "reason": "countCap",
-      "bytes": 57814
-     },
-     {
-      "id": "c489-16",
-      "reason": "countCap",
-      "bytes": 113562
-     },
-     {
       "id": "c656-0",
       "reason": "countCap",
       "bytes": 26760
-     },
-     {
-      "id": "c931-24",
-      "reason": "countCap",
-      "bytes": 69882
      },
      {
       "id": "c379-7",
@@ -21068,29 +19282,9 @@
       "bytes": 8370
      },
      {
-      "id": "c342-27",
-      "reason": "countCap",
-      "bytes": 194542
-     },
-     {
       "id": "c241-12",
       "reason": "countCap",
       "bytes": 117539
-     },
-     {
-      "id": "c287-8",
-      "reason": "countCap",
-      "bytes": 27787
-     },
-     {
-      "id": "c927-25",
-      "reason": "countCap",
-      "bytes": 80150
-     },
-     {
-      "id": "c64-5",
-      "reason": "countCap",
-      "bytes": 173866
      },
      {
       "id": "c3-3",
@@ -21098,18 +19292,23 @@
       "bytes": 3812915
      },
      {
-      "id": "c389-23",
+      "id": "c817-6",
       "reason": "countCap",
-      "bytes": 23358
+      "bytes": 2211610
      },
      {
-      "id": "c817-6",
-      "reason": "softLimitBackedUp",
-      "bytes": 2211610
+      "id": "c535-13",
+      "reason": "countCap",
+      "bytes": 1887312
+     },
+     {
+      "id": "c58-31",
+      "reason": "countCap",
+      "bytes": 169918
      }
     ],
-    "remaining_items": 7,
-    "remaining_bytes": 2605576,
+    "remaining_items": 18,
+    "remaining_bytes": 8479822,
     "over_budget_with_pinned_only": false
    }
   },
@@ -21409,80 +19608,10 @@
       "id": "c848-19",
       "reason": "hardLimitBackedUp",
       "bytes": 2124
-     },
-     {
-      "id": "c980-6",
-      "reason": "hardLimitUnsynced",
-      "bytes": 2160169
-     },
-     {
-      "id": "c51-23",
-      "reason": "hardLimitUnsynced",
-      "bytes": 4676566
-     },
-     {
-      "id": "c746-2",
-      "reason": "hardLimitUnsynced",
-      "bytes": 126068
-     },
-     {
-      "id": "c902-32",
-      "reason": "hardLimitUnsynced",
-      "bytes": 172324
-     },
-     {
-      "id": "c611-25",
-      "reason": "hardLimitUnsynced",
-      "bytes": 181531
-     },
-     {
-      "id": "c293-20",
-      "reason": "hardLimitUnsynced",
-      "bytes": 119494
-     },
-     {
-      "id": "c938-29",
-      "reason": "hardLimitUnsynced",
-      "bytes": 20720
-     },
-     {
-      "id": "c512-31",
-      "reason": "hardLimitUnsynced",
-      "bytes": 43638
-     },
-     {
-      "id": "c589-0",
-      "reason": "hardLimitUnsynced",
-      "bytes": 3321
-     },
-     {
-      "id": "c841-14",
-      "reason": "hardLimitUnsynced",
-      "bytes": 38401
-     },
-     {
-      "id": "c405-12",
-      "reason": "hardLimitUnsynced",
-      "bytes": 1058646
-     },
-     {
-      "id": "c492-17",
-      "reason": "hardLimitUnsynced",
-      "bytes": 49591
-     },
-     {
-      "id": "c870-10",
-      "reason": "hardLimitUnsynced",
-      "bytes": 136788
-     },
-     {
-      "id": "c54-15",
-      "reason": "hardLimitUnsynced",
-      "bytes": 1550889
      }
     ],
-    "remaining_items": 8,
-    "remaining_bytes": 3497934,
+    "remaining_items": 22,
+    "remaining_bytes": 13836080,
     "over_budget_with_pinned_only": false
    }
   },
@@ -21753,11 +19882,6 @@
       "bytes": 161545
      },
      {
-      "id": "c112-31",
-      "reason": "countCap",
-      "bytes": 43963
-     },
-     {
       "id": "c414-24",
       "reason": "countCap",
       "bytes": 132547
@@ -21768,16 +19892,6 @@
       "bytes": 145671
      },
      {
-      "id": "c169-16",
-      "reason": "countCap",
-      "bytes": 22530
-     },
-     {
-      "id": "c527-26",
-      "reason": "countCap",
-      "bytes": 75951
-     },
-     {
       "id": "c177-8",
       "reason": "countCap",
       "bytes": 194867
@@ -21786,6 +19900,21 @@
       "id": "c955-9",
       "reason": "countCap",
       "bytes": 84996
+     },
+     {
+      "id": "c797-11",
+      "reason": "countCap",
+      "bytes": 146061
+     },
+     {
+      "id": "c976-15",
+      "reason": "countCap",
+      "bytes": 100991
+     },
+     {
+      "id": "c156-5",
+      "reason": "countCap",
+      "bytes": 40232
      },
      {
       "id": "c259-23",
@@ -21803,19 +19932,9 @@
       "bytes": 182551
      },
      {
-      "id": "c797-11",
-      "reason": "hardLimitBackedUp",
-      "bytes": 146061
-     },
-     {
       "id": "c131-28",
       "reason": "hardLimitBackedUp",
       "bytes": 138251
-     },
-     {
-      "id": "c976-15",
-      "reason": "hardLimitBackedUp",
-      "bytes": 100991
      },
      {
       "id": "c413-6",
@@ -21831,60 +19950,10 @@
       "id": "c780-30",
       "reason": "hardLimitBackedUp",
       "bytes": 52919
-     },
-     {
-      "id": "c156-5",
-      "reason": "hardLimitBackedUp",
-      "bytes": 40232
-     },
-     {
-      "id": "c598-14",
-      "reason": "hardLimitUnsynced",
-      "bytes": 149136
-     },
-     {
-      "id": "c95-17",
-      "reason": "hardLimitUnsynced",
-      "bytes": 1043535
-     },
-     {
-      "id": "c624-20",
-      "reason": "hardLimitUnsynced",
-      "bytes": 101846
-     },
-     {
-      "id": "c331-19",
-      "reason": "hardLimitUnsynced",
-      "bytes": 3761470
-     },
-     {
-      "id": "c752-4",
-      "reason": "hardLimitUnsynced",
-      "bytes": 108204
-     },
-     {
-      "id": "c80-0",
-      "reason": "hardLimitUnsynced",
-      "bytes": 128377
-     },
-     {
-      "id": "c651-22",
-      "reason": "hardLimitUnsynced",
-      "bytes": 168942
-     },
-     {
-      "id": "c135-21",
-      "reason": "hardLimitUnsynced",
-      "bytes": 64011
-     },
-     {
-      "id": "c654-12",
-      "reason": "hardLimitUnsynced",
-      "bytes": 4104839
      }
     ],
-    "remaining_items": 7,
-    "remaining_bytes": 639956,
+    "remaining_items": 19,
+    "remaining_bytes": 10412760,
     "over_budget_with_pinned_only": false
    }
   },
@@ -22164,11 +20233,6 @@
       "bytes": 79832
      },
      {
-      "id": "c752-7",
-      "reason": "countCap",
-      "bytes": 175147
-     },
-     {
       "id": "c796-16",
       "reason": "countCap",
       "bytes": 138225
@@ -22177,6 +20241,11 @@
       "id": "c640-20",
       "reason": "countCap",
       "bytes": 32288
+     },
+     {
+      "id": "c574-31",
+      "reason": "countCap",
+      "bytes": 132655
      },
      {
       "id": "c692-27",
@@ -22200,7 +20269,7 @@
      }
     ],
     "remaining_items": 29,
-    "remaining_bytes": 6786976,
+    "remaining_bytes": 6829468,
     "over_budget_with_pinned_only": false
    }
   },
@@ -22596,21 +20665,6 @@
    "expected": {
     "retirements": [
      {
-      "id": "c120-11",
-      "reason": "countCap",
-      "bytes": 3821273
-     },
-     {
-      "id": "c292-18",
-      "reason": "countCap",
-      "bytes": 170572
-     },
-     {
-      "id": "c984-34",
-      "reason": "countCap",
-      "bytes": 118135
-     },
-     {
       "id": "c656-20",
       "reason": "countCap",
       "bytes": 60809
@@ -22626,34 +20680,9 @@
       "bytes": 28747
      },
      {
-      "id": "c248-12",
-      "reason": "countCap",
-      "bytes": 182915
-     },
-     {
-      "id": "c398-33",
-      "reason": "countCap",
-      "bytes": 43437
-     },
-     {
       "id": "c649-35",
       "reason": "countCap",
       "bytes": 41720
-     },
-     {
-      "id": "c977-23",
-      "reason": "countCap",
-      "bytes": 4056
-     },
-     {
-      "id": "c606-19",
-      "reason": "countCap",
-      "bytes": 149593
-     },
-     {
-      "id": "c930-21",
-      "reason": "countCap",
-      "bytes": 103116
      },
      {
       "id": "c424-25",
@@ -22671,11 +20700,6 @@
       "bytes": 114971
      },
      {
-      "id": "c253-27",
-      "reason": "countCap",
-      "bytes": 101997
-     },
-     {
       "id": "c339-10",
       "reason": "countCap",
       "bytes": 191069
@@ -22684,11 +20708,6 @@
       "id": "c413-32",
       "reason": "countCap",
       "bytes": 129730
-     },
-     {
-      "id": "c455-1",
-      "reason": "countCap",
-      "bytes": 127116
      },
      {
       "id": "c122-3",
@@ -22706,58 +20725,18 @@
       "bytes": 111795
      },
      {
-      "id": "c971-4",
-      "reason": "countCap",
-      "bytes": 1347725
-     },
-     {
-      "id": "c501-13",
-      "reason": "countCap",
-      "bytes": 67532
-     },
-     {
-      "id": "c549-8",
-      "reason": "countCap",
-      "bytes": 156656
-     },
-     {
       "id": "c981-16",
       "reason": "countCap",
       "bytes": 140896
      },
      {
-      "id": "c614-6",
-      "reason": "countCap",
-      "bytes": 157336
-     },
-     {
       "id": "c751-5",
       "reason": "countCap",
       "bytes": 157543
-     },
-     {
-      "id": "c519-22",
-      "reason": "hardLimitUnsynced",
-      "bytes": 45974
-     },
-     {
-      "id": "c266-30",
-      "reason": "hardLimitUnsynced",
-      "bytes": 53387
-     },
-     {
-      "id": "c74-28",
-      "reason": "hardLimitUnsynced",
-      "bytes": 63965
-     },
-     {
-      "id": "c537-14",
-      "reason": "hardLimitUnsynced",
-      "bytes": 4726110
      }
     ],
-    "remaining_items": 5,
-    "remaining_bytes": 1832870,
+    "remaining_items": 23,
+    "remaining_bytes": 13273765,
     "over_budget_with_pinned_only": false
    }
   },
@@ -23023,16 +21002,6 @@
       "bytes": 2026077
      },
      {
-      "id": "c456-6",
-      "reason": "countCap",
-      "bytes": 192302
-     },
-     {
-      "id": "c544-17",
-      "reason": "countCap",
-      "bytes": 71091
-     },
-     {
       "id": "c725-9",
       "reason": "countCap",
       "bytes": 161913
@@ -23041,11 +21010,6 @@
       "id": "c643-14",
       "reason": "countCap",
       "bytes": 94899
-     },
-     {
-      "id": "c343-22",
-      "reason": "countCap",
-      "bytes": 60725
      },
      {
       "id": "c910-11",
@@ -23073,14 +21037,29 @@
       "bytes": 157878
      },
      {
-      "id": "c44-32",
-      "reason": "countCap",
-      "bytes": 108763
-     },
-     {
       "id": "c824-15",
       "reason": "countCap",
       "bytes": 37202
+     },
+     {
+      "id": "c942-16",
+      "reason": "countCap",
+      "bytes": 107735
+     },
+     {
+      "id": "c918-4",
+      "reason": "countCap",
+      "bytes": 136304
+     },
+     {
+      "id": "c270-23",
+      "reason": "countCap",
+      "bytes": 992
+     },
+     {
+      "id": "c763-0",
+      "reason": "countCap",
+      "bytes": 131384
      },
      {
       "id": "c180-5",
@@ -23088,13 +21067,13 @@
       "bytes": 181169
      },
      {
-      "id": "c918-4",
+      "id": "c980-29",
       "reason": "hardLimitBackedUp",
-      "bytes": 136304
+      "bytes": 112178
      }
     ],
     "remaining_items": 20,
-    "remaining_bytes": 4436949,
+    "remaining_bytes": 4517541,
     "over_budget_with_pinned_only": false
    }
   },
@@ -23238,11 +21217,6 @@
    "expected": {
     "retirements": [
      {
-      "id": "c999-3",
-      "reason": "countCap",
-      "bytes": 103881
-     },
-     {
       "id": "c842-7",
       "reason": "countCap",
       "bytes": 125520
@@ -23251,10 +21225,15 @@
       "id": "c896-10",
       "reason": "countCap",
       "bytes": 119528
+     },
+     {
+      "id": "c283-4",
+      "reason": "countCap",
+      "bytes": 28920
      }
     ],
     "remaining_items": 11,
-    "remaining_bytes": 1067481,
+    "remaining_bytes": 1142442,
     "over_budget_with_pinned_only": false
    }
   },
@@ -23513,19 +21492,19 @@
       "bytes": 173679
      },
      {
-      "id": "c5-0",
+      "id": "c395-23",
       "reason": "countCap",
-      "bytes": 13394
+      "bytes": 81431
      },
      {
-      "id": "c894-8",
+      "id": "c703-30",
       "reason": "countCap",
-      "bytes": 35084
+      "bytes": 159922
      },
      {
-      "id": "c706-28",
+      "id": "c762-6",
       "reason": "countCap",
-      "bytes": 46131
+      "bytes": 38631
      },
      {
       "id": "c638-27",
@@ -23561,15 +21540,10 @@
       "id": "c503-32",
       "reason": "hardLimitBackedUp",
       "bytes": 164154
-     },
-     {
-      "id": "c703-30",
-      "reason": "hardLimitBackedUp",
-      "bytes": 159922
      }
     ],
-    "remaining_items": 22,
-    "remaining_bytes": 1952107,
+    "remaining_items": 23,
+    "remaining_bytes": 1926654,
     "over_budget_with_pinned_only": false
    }
   },
@@ -23786,16 +21760,6 @@
       "bytes": 2398
      },
      {
-      "id": "c46-3",
-      "reason": "countCap",
-      "bytes": 106713
-     },
-     {
-      "id": "c107-16",
-      "reason": "countCap",
-      "bytes": 119445
-     },
-     {
       "id": "c201-19",
       "reason": "countCap",
       "bytes": 76258
@@ -23811,11 +21775,6 @@
       "bytes": 81014
      },
      {
-      "id": "c996-20",
-      "reason": "countCap",
-      "bytes": 167597
-     },
-     {
       "id": "c412-10",
       "reason": "countCap",
       "bytes": 151947
@@ -23824,11 +21783,6 @@
       "id": "c478-15",
       "reason": "countCap",
       "bytes": 133239
-     },
-     {
-      "id": "c949-2",
-      "reason": "countCap",
-      "bytes": 1859486
      },
      {
       "id": "c203-12",
@@ -23841,39 +21795,9 @@
       "bytes": 199565
      },
      {
-      "id": "c811-24",
-      "reason": "countCap",
-      "bytes": 62190
-     },
-     {
-      "id": "c649-22",
-      "reason": "countCap",
-      "bytes": 65321
-     },
-     {
-      "id": "c327-6",
-      "reason": "countCap",
-      "bytes": 19074
-     },
-     {
       "id": "c886-26",
       "reason": "countCap",
       "bytes": 47761
-     },
-     {
-      "id": "c788-9",
-      "reason": "countCap",
-      "bytes": 31157
-     },
-     {
-      "id": "c33-11",
-      "reason": "countCap",
-      "bytes": 193618
-     },
-     {
-      "id": "c174-17",
-      "reason": "countCap",
-      "bytes": 75344
      },
      {
       "id": "c70-13",
@@ -23881,28 +21805,23 @@
       "bytes": 130773
      },
      {
-      "id": "c115-27",
-      "reason": "hardLimitBackedUp",
-      "bytes": 144834
-     },
-     {
       "id": "c355-14",
-      "reason": "hardLimitBackedUp",
+      "reason": "countCap",
       "bytes": 143454
      },
      {
-      "id": "c40-5",
-      "reason": "hardLimitBackedUp",
-      "bytes": 127133
+      "id": "c115-27",
+      "reason": "countCap",
+      "bytes": 144834
      },
      {
-      "id": "c893-18",
-      "reason": "hardLimitUnsynced",
-      "bytes": 4512477
+      "id": "c40-5",
+      "reason": "countCap",
+      "bytes": 127133
      }
     ],
-    "remaining_items": 4,
-    "remaining_bytes": 494905,
+    "remaining_items": 15,
+    "remaining_bytes": 7707327,
     "over_budget_with_pinned_only": false
    }
   },
@@ -24175,19 +22094,9 @@
       "bytes": 85432
      },
      {
-      "id": "c186-4",
-      "reason": "countCap",
-      "bytes": 141674
-     },
-     {
       "id": "c596-30",
       "reason": "countCap",
       "bytes": 156366
-     },
-     {
-      "id": "c50-1",
-      "reason": "countCap",
-      "bytes": 153098
      },
      {
       "id": "c952-33",
@@ -24198,11 +22107,6 @@
       "id": "c557-5",
       "reason": "countCap",
       "bytes": 116533
-     },
-     {
-      "id": "c139-6",
-      "reason": "countCap",
-      "bytes": 121213
      },
      {
       "id": "c561-12",
@@ -24245,13 +22149,28 @@
       "bytes": 74742
      },
      {
-      "id": "c424-32",
+      "id": "c199-26",
       "reason": "countCap",
-      "bytes": 179370
+      "bytes": 91867
+     },
+     {
+      "id": "c469-24",
+      "reason": "countCap",
+      "bytes": 111975
+     },
+     {
+      "id": "c548-16",
+      "reason": "countCap",
+      "bytes": 170197
+     },
+     {
+      "id": "c44-10",
+      "reason": "countCap",
+      "bytes": 3603
      }
     ],
     "remaining_items": 20,
-    "remaining_bytes": 3331568,
+    "remaining_bytes": 3549281,
     "over_budget_with_pinned_only": false
    }
   },
@@ -24456,29 +22375,9 @@
       "bytes": 174935
      },
      {
-      "id": "c724-5",
-      "reason": "countCap",
-      "bytes": 197853
-     },
-     {
-      "id": "c704-15",
-      "reason": "countCap",
-      "bytes": 55948
-     },
-     {
       "id": "c167-4",
       "reason": "countCap",
       "bytes": 104570
-     },
-     {
-      "id": "c282-10",
-      "reason": "countCap",
-      "bytes": 85823
-     },
-     {
-      "id": "c848-9",
-      "reason": "countCap",
-      "bytes": 131666
      },
      {
       "id": "c981-7",
@@ -24486,28 +22385,33 @@
       "bytes": 95667
      },
      {
-      "id": "c985-3",
-      "reason": "countCap",
-      "bytes": 62968
-     },
-     {
-      "id": "c170-6",
-      "reason": "countCap",
-      "bytes": 128338
-     },
-     {
       "id": "c329-11",
       "reason": "countCap",
       "bytes": 88904
      },
      {
-      "id": "c822-12",
+      "id": "c439-16",
       "reason": "countCap",
-      "bytes": 187625
+      "bytes": 13407
+     },
+     {
+      "id": "c102-19",
+      "reason": "countCap",
+      "bytes": 118516
+     },
+     {
+      "id": "c35-1",
+      "reason": "countCap",
+      "bytes": 187937
+     },
+     {
+      "id": "c870-18",
+      "reason": "countCap",
+      "bytes": 137951
      }
     ],
-    "remaining_items": 11,
-    "remaining_bytes": 1082107,
+    "remaining_items": 14,
+    "remaining_bytes": 1474517,
     "over_budget_with_pinned_only": false
    }
   },
@@ -24877,11 +22781,6 @@
       "bytes": 80910
      },
      {
-      "id": "c618-5",
-      "reason": "countCap",
-      "bytes": 122926
-     },
-     {
       "id": "c666-15",
       "reason": "countCap",
       "bytes": 146555
@@ -24892,43 +22791,58 @@
       "bytes": 100867
      },
      {
-      "id": "c402-14",
-      "reason": "countCap",
-      "bytes": 178643
-     },
-     {
-      "id": "c512-26",
-      "reason": "countCap",
-      "bytes": 64054
-     },
-     {
-      "id": "c148-8",
-      "reason": "countCap",
-      "bytes": 127545
-     },
-     {
       "id": "c697-28",
       "reason": "countCap",
       "bytes": 4062388
      },
      {
-      "id": "c820-20",
+      "id": "c437-25",
       "reason": "countCap",
-      "bytes": 63357
+      "bytes": 95943
      },
      {
       "id": "c294-32",
-      "reason": "softLimitBackedUp",
+      "reason": "countCap",
       "bytes": 3711408
      },
      {
+      "id": "c634-24",
+      "reason": "countCap",
+      "bytes": 90741
+     },
+     {
+      "id": "c597-23",
+      "reason": "countCap",
+      "bytes": 13724
+     },
+     {
       "id": "c676-9",
-      "reason": "softLimitBackedUp",
+      "reason": "countCap",
       "bytes": 2426961
+     },
+     {
+      "id": "c337-3",
+      "reason": "hardLimitBackedUp",
+      "bytes": 126429
+     },
+     {
+      "id": "c655-31",
+      "reason": "hardLimitBackedUp",
+      "bytes": 122490
+     },
+     {
+      "id": "c949-17",
+      "reason": "hardLimitBackedUp",
+      "bytes": 62604
+     },
+     {
+      "id": "c170-11",
+      "reason": "hardLimitBackedUp",
+      "bytes": 47091
      }
     ],
-    "remaining_items": 21,
-    "remaining_bytes": 6469297,
+    "remaining_items": 19,
+    "remaining_bytes": 6466800,
     "over_budget_with_pinned_only": false
    }
   },
@@ -25182,64 +23096,14 @@
    "expected": {
     "retirements": [
      {
-      "id": "c766-8",
-      "reason": "countCap",
-      "bytes": 104670
-     },
-     {
-      "id": "c340-19",
-      "reason": "countCap",
-      "bytes": 125328
-     },
-     {
-      "id": "c467-14",
-      "reason": "countCap",
-      "bytes": 145749
-     },
-     {
-      "id": "c186-7",
-      "reason": "countCap",
-      "bytes": 184248
-     },
-     {
-      "id": "c309-29",
-      "reason": "countCap",
-      "bytes": 1242323
-     },
-     {
-      "id": "c492-11",
-      "reason": "countCap",
-      "bytes": 14117
-     },
-     {
-      "id": "c868-2",
-      "reason": "countCap",
-      "bytes": 101525
-     },
-     {
       "id": "c572-27",
       "reason": "countCap",
       "bytes": 34786
      },
      {
-      "id": "c443-33",
-      "reason": "countCap",
-      "bytes": 145992
-     },
-     {
-      "id": "c553-9",
-      "reason": "countCap",
-      "bytes": 189963
-     },
-     {
       "id": "c715-26",
       "reason": "countCap",
       "bytes": 153719
-     },
-     {
-      "id": "c1-31",
-      "reason": "countCap",
-      "bytes": 133254
      },
      {
       "id": "c442-4",
@@ -25250,10 +23114,35 @@
       "id": "c140-16",
       "reason": "countCap",
       "bytes": 131372
+     },
+     {
+      "id": "c847-21",
+      "reason": "countCap",
+      "bytes": 155678
+     },
+     {
+      "id": "c988-17",
+      "reason": "countCap",
+      "bytes": 65798
+     },
+     {
+      "id": "c553-1",
+      "reason": "countCap",
+      "bytes": 154828
+     },
+     {
+      "id": "c949-5",
+      "reason": "countCap",
+      "bytes": 126631
+     },
+     {
+      "id": "c481-24",
+      "reason": "countCap",
+      "bytes": 72236
      }
     ],
-    "remaining_items": 20,
-    "remaining_bytes": 8132816,
+    "remaining_items": 25,
+    "remaining_bytes": 9944814,
     "over_budget_with_pinned_only": false
    }
   }
