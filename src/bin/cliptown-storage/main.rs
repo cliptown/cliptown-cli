@@ -412,12 +412,14 @@ fn prune(args: &Args) -> Result<Value> {
     if candidates.len() > 100_000 {
         return Err(CliError::io("metadata row budget exceeded"));
     }
-    // The old app policy is retained for comparison only. Local digest columns
-    // are not authenticated receipts. Even the conditional preview must not
-    // suggest pinned or unmatched rows as eligible for safe retirement.
+    // Local digest columns are observations, not authenticated receipts.
+    // The planner previews only unpinned, matching rows; execution is disabled.
     let plan = plan_retention(&candidates, budget).map_err(CliError::io)?;
     let mut proposed = Vec::new();
-    let mut protected = 0;
+    let protected = candidates
+        .iter()
+        .filter(|c| c.pinned || !c.backed_up_to_both)
+        .count();
     let mut remaining_bytes = candidates.iter().try_fold(0_i64, |total, row| {
         total
             .checked_add(row.bytes)
@@ -433,9 +435,10 @@ fn prune(args: &Args) -> Result<Value> {
             remaining_bytes -= r.bytes;
             proposed.push(json!({ "id": r.id, "reason": r.reason.name(), "bytes": r.bytes }));
         } else {
-            protected += 1;
+            return Err(CliError::io("conditional planner returned a protected row"));
         }
     }
+    let remaining_unpinned = candidates.iter().filter(|c| !c.pinned).count() - proposed.len();
     let before = db_footprint(&path);
     Ok(json!({
         "database": path,
@@ -447,14 +450,16 @@ fn prune(args: &Args) -> Result<Value> {
             "soft_max_bytes": budget.soft_max_bytes, "large_item_bytes": budget.large_item_bytes,
         },
         "conditional_candidates": proposed,
-        "protected_legacy_candidates": protected,
+        "protected_candidates": protected,
+        "unresolved_count_excess_if_verified": (remaining_unpinned as i64 - budget.max_items).max(0),
+        "unresolved_byte_excess_if_verified": (remaining_bytes - budget.max_bytes).max(0),
         "retired": [],
         "retired_unsynced": 0,
         "remaining_items_if_verified": candidates.len() - proposed.len(),
         "remaining_payload_bytes_if_verified": remaining_bytes,
         "file_bytes_before": before,
         "file_bytes_after": before,
-        "note": "Conditional subset of legacy plan; not a complete safe plan or deletion authorization",
+        "note": "Conditional preview only; unmet budgets preserve protected items. No deletion authorization",
     }))
 }
 
@@ -627,8 +632,9 @@ mod tests {
         let out = prune(&args(&["prune", "--db", db_arg, "--max-items", "5"])).unwrap();
         assert_eq!(out["dry_run"], true);
         assert!(out["retired"].as_array().unwrap().is_empty());
-        assert_eq!(out["conditional_candidates"].as_array().unwrap().len(), 1);
-        assert_eq!(out["protected_legacy_candidates"], 3);
+        assert_eq!(out["conditional_candidates"].as_array().unwrap().len(), 2);
+        assert_eq!(out["protected_candidates"], 8);
+        assert_eq!(out["unresolved_count_excess_if_verified"], 2);
         let count: i64 = open(&db, false)
             .unwrap()
             .query_row("SELECT count(*) FROM clips", [], |r| r.get(0))
