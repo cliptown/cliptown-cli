@@ -138,5 +138,4 @@ mod tests {
         assert!(sentinel.is_file());
         assert!(LifetimeLock::acquire(dir.path()).is_ok());
     }
-
 }
